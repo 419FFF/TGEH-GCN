@@ -1,0 +1,36 @@
+{
+  "created": "from scratch",
+  "platform": "gc",
+  "version": "GANP7U",
+  "compiler": "GC/1.3.2",
+  "game": {
+    "what": "your copy of the game",
+    "path": "orig/GANP7U/Animaniacs - The Great Edgar Hunt (Europe) (En,Fr,De,Es,It).rvz",
+    "sha1": null
+  },
+  "setup": [
+    [
+      "python",
+      "configure.py",
+      "--dtk",
+      "%USERPROFILE%\\AppData\\Local\\decompnet\\toolchains\\dtk\\dtk.exe",
+      "--binutils",
+      "%USERPROFILE%\\AppData\\Local\\decompnet\\toolchains\\gc-wii-binutils",
+      "--compilers",
+      "%USERPROFILE%\\AppData\\Local\\decompnet\\toolchains\\mwcc",
+      "--objdiff",
+      "%USERPROFILE%\\AppData\\Local\\decompnet\\toolchains\\objdiff-cli\\objdiff-cli.exe",
+      "--sjiswrap",
+      "%USERPROFILE%\\AppData\\Local\\decompnet\\toolchains\\sjiswrap\\sjiswrap.exe"
+    ],
+    [
+      "ninja",
+      "all_source",
+      "build/GANP7U/report.json"
+    ]
+  ],
+  "rebuild": {
+    "identical": false,
+    "detail": "1 files differ: main.dol"
+  }
+}

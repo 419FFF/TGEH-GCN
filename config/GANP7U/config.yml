@@ -1,0 +1,10 @@
+# Made by decompdecomp. See config.example.yml for every option.
+object_base: orig/GANP7U
+object: sys/main.dol
+hash: bd2bb752a0e5de2f31c519a2f344811e95a62631
+symbols: config/GANP7U/symbols.txt
+splits: config/GANP7U/splits.txt
+mw_comment_version: 10
+detect_objects: true
+detect_strings: true
+write_asm: true

@@ -1,0 +1,13 @@
+Sections:
+	.init       type:code align:4
+	.text       type:code align:4
+	.rodata2    type:rodata align:4
+	.rodata     type:rodata align:4
+	.data       type:data align:4
+	.bss        type:bss align:4
+	.sdata      type:data align:16
+	.sbss       type:bss align:4
+	.sdata2     type:rodata align:16
+
+auto/text_80003300.c:
+	.text       start:0x80003300 end:0x801BBC00
