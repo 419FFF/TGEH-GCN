@@ -1,11 +1,15 @@
-## Progress (21 December 2026)
+## Progress (22 December 2026)
 
 | | Functions | Bytes of code |
 |---|---|---|
-| Matched | 474 of 5,615 (8.4%) | 4,712 of 1,803,348 (0.26%) |
-| Still open | 5,141 | 1,798,636 |
+| Matched | 1,058 of 5,615 (18.8%) | 55,000 of 1,803,348 (3.05%) |
+| Still open | 4,557 | 1,748,348 |
 
 Matched with AI agents; only code that compiles to the game's bytes counts. No game files are included: you need your own copy.
+
+Functions in `src/prodg/` are the ones built with ProDG 3.9.3 (GCC 2.95 for GameCube), `-O2 -mcpu=750 -meabi -mhard-float -msdata=eabi -G8`, one per file. They aren't part of the CodeWarrior build yet.
+
+![Decompilation progress map](progress/decompdecomp-progress.svg)
 
 # Animaniacs (GANP7U) decompilation
 
