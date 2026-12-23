@@ -1,0 +1,113 @@
+#include "common.h"
+
+typedef struct XmlNode XmlNode;
+
+extern void fn_80169E14(void);
+extern void fn_80169E54(void);
+extern XmlNode *fn_80164C20(XmlNode *, const char *, void (*)(), int);
+extern void fn_80164E1C(XmlNode *, const char *, void (*)());
+extern void fn_80164FE0(const char *, int);
+extern void fn_80164EB0(XmlNode *);
+extern void fn_80183C4C(char *, int);
+extern void fn_80183C18(const char *);
+extern int fn_8012F294(const char *, void (*)());
+extern void fn_8012E270();
+extern void fn_8012E284();
+extern void fn_8012E2D8();
+extern void fn_8012E2FC();
+extern void fn_8012E3E4();
+extern void fn_8012E41C();
+extern void fn_8012E478();
+extern void fn_8012E4C0();
+extern void fn_8012E508();
+extern void fn_8012E550();
+extern void fn_8012E5EC();
+extern void fn_8012E684();
+extern void fn_8012E6D4();
+extern void fn_8012EB24();
+extern void fn_8012EB8C();
+extern void fn_8012EBE8();
+extern void fn_8012EC44();
+extern void fn_8012EC98();
+extern void fn_8012ECF8();
+extern void fn_8012ED18();
+extern int lbl_8026C6B4, lbl_8026C6B8, lbl_8026C6BC, lbl_8026C6C0, lbl_8026C6C4, lbl_8026C6C8, lbl_8026C6CC;
+extern int lbl_8026C6D0, lbl_8026C6D4, lbl_8026C6D8, lbl_8026C6DC, lbl_8026C6E0, lbl_8026C6E4, lbl_8026C6E8;
+extern int lbl_8026C6EC, lbl_8026C6F0, lbl_8026C6F4, lbl_8026C6F8, lbl_8026C6FC, lbl_8026C700, lbl_8026C704;
+extern int lbl_8026C708, lbl_8026C70C, lbl_8026C710, lbl_8026C714, lbl_8026C718, lbl_8026C71C, lbl_8026C720;
+extern int lbl_8026C724, lbl_8026C728, lbl_8026C72C, lbl_8026C730, lbl_8026C734, lbl_8026C738, lbl_8026C73C;
+extern int lbl_8026C740, lbl_8026C744, lbl_8026C748, lbl_8026C74C, lbl_8026C750, lbl_8026C754, lbl_8026C758;
+extern int lbl_8026C75C, lbl_8026C760, lbl_8026C764, lbl_8026C768, lbl_8026C77C, lbl_8026C780, lbl_8026C784;
+extern int lbl_8026C788, lbl_8026C78C;
+
+void fn_8012ED68(void)
+{
+    XmlNode *root;
+    XmlNode *trigger;
+    char path[0x80];
+
+    fn_80169E14();
+    root = fn_80164C20(0, "triggers", fn_8012E270, 0);
+    trigger = fn_80164C20(root, "trigger", fn_8012E284, 0);
+    fn_80164E1C(trigger, "name", fn_8012E2D8);
+    fn_80164E1C(trigger, "setting", fn_8012E2FC);
+    fn_80169E54();
+
+    fn_80183C4C(path, 0x80);
+    fn_80183C18("levels/");
+    fn_80164FE0("triggers.txt", 0);
+    fn_80183C18(path);
+    fn_80164EB0(root);
+
+    lbl_8026C6B4 = fn_8012F294("ProximityIn", fn_8012E550);
+    lbl_8026C6B8 = fn_8012F294("ProximityOut", fn_8012E5EC);
+    lbl_8026C6BC = fn_8012F294("Collision", 0);
+    lbl_8026C6C0 = fn_8012F294("Hit", 0);
+    lbl_8026C6C4 = fn_8012F294("PlayerHit", 0);
+    lbl_8026C6C8 = fn_8012F294("PlayerHitInBound", 0);
+    lbl_8026C6CC = fn_8012F294("Dead", fn_8012E41C);
+    lbl_8026C6D0 = fn_8012F294("PlayerOn", 0);
+    lbl_8026C6D4 = fn_8012F294("PlayerOff", 0);
+    lbl_8026C6D8 = fn_8012F294("Timer", fn_8012E684);
+    lbl_8026C6DC = fn_8012F294("Animation", fn_8012E6D4);
+    lbl_8026C6E0 = fn_8012F294("Pickup", 0);
+    lbl_8026C77C = fn_8012F294("PlayerStood", fn_8012E508);
+    lbl_8026C734 = fn_8012F294("hellcubecompleted", fn_8012E478);
+    lbl_8026C738 = fn_8012F294("hellcubeonefacedone", fn_8012E4C0);
+    lbl_8026C6E4 = fn_8012F294("splash", 0);
+    lbl_8026C6E8 = fn_8012F294("Pickup2", 0);
+    lbl_8026C6EC = fn_8012F294("DoorOpen", 0);
+    lbl_8026C6F0 = fn_8012F294("DoorClose", 0);
+    lbl_8026C760 = fn_8012F294("wagrothcompleted", 0);
+    lbl_8026C6F4 = fn_8012F294("PatBTowerCompleted", 0);
+    lbl_8026C6F8 = fn_8012F294("PatBMagnetCompleted", 0);
+    lbl_8026C6FC = fn_8012F294("PatBDigCompleted", 0);
+    lbl_8026C700 = fn_8012F294("PatBBombCompleted", 0);
+    lbl_8026C704 = fn_8012F294("PatBGlassCompleted", 0);
+    lbl_8026C708 = fn_8012F294("AztecPillarCompleted", 0);
+    lbl_8026C710 = fn_8012F294("BenHimRaceCompleted", 0);
+    lbl_8026C70C = fn_8012F294("SunlightRoomCompleted", 0);
+    lbl_8026C714 = fn_8012F294("BoundIn", fn_8012EB24);
+    lbl_8026C718 = fn_8012F294("BoundEntered", fn_8012EB8C);
+    lbl_8026C71C = fn_8012F294("BoundLeft", fn_8012EBE8);
+    lbl_8026C780 = fn_8012F294("BoundSneak", fn_8012EC44);
+    lbl_8026C720 = fn_8012F294("BoundLongAttack", 0);
+    lbl_8026C724 = fn_8012F294("ActionPressed", 0);
+    lbl_8026C728 = fn_8012F294("StargateCompleted", 0);
+    lbl_8026C72C = fn_8012F294("BroncoCompleted", 0);
+    lbl_8026C784 = fn_8012F294("platform", fn_8012ECF8);
+    lbl_8026C73C = fn_8012F294("trainbosswon", 0);
+    lbl_8026C730 = fn_8012F294("CCDevilleCompleted", 0);
+    lbl_8026C764 = fn_8012F294("GhostTrainFrontCompleted", 0);
+    lbl_8026C768 = fn_8012F294("GhostTrainBackCompleted", 0);
+    lbl_8026C740 = fn_8012F294("Herded", fn_8012E3E4);
+    lbl_8026C788 = fn_8012F294("buttonpressed", fn_8012ED18);
+    lbl_8026C78C = fn_8012F294("witchdefeat", 0);
+    lbl_8026C75C = fn_8012F294("GroundPoundInBound", 0);
+    lbl_8026C744 = fn_8012F294("LimboStart", 0);
+    lbl_8026C748 = fn_8012F294("LimboEnd", 0);
+    lbl_8026C74C = fn_8012F294("LimboFall", fn_8012EC98);
+    lbl_8026C750 = fn_8012F294("Haggler1Completed", 0);
+    lbl_8026C754 = fn_8012F294("Haggler2Completed", 0);
+    lbl_8026C758 = fn_8012F294("Haggler3Completed", 0);
+}
