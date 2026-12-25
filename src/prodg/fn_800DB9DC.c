@@ -1,0 +1,88 @@
+#include "common.h"
+
+typedef struct { int f[9]; } Params_DB9DC;
+typedef struct { float x, y, z; } Vec3_DB9DC;
+typedef struct {
+    char pad000[0x14];
+    int unk14;
+    char pad018[0xE0 - 0x18];
+    int unkE0;
+    char pad0E4[0x114 - 0xE4];
+    int unk114, unk118, unk11C, unk120, unk124;
+    char pad128[0x13C - 0x128];
+    char unk13C[5][0x40];
+    char pad27C[0xE3C - 0x27C];
+    int unkE3C, unkE40, unkE44, unkE48, unkE4C;
+    char padE50[0x117C - 0xE50];
+    float unk117C;
+    char pad1180[0x1198 - 0x1180];
+    int unk1198, unk119C, unk11A0, unk11A4, unk11A8;
+} State_DB9DC;
+typedef struct { char pad[0x2C]; char *unk2C; } Obj_DB9DC;
+extern State_DB9DC lbl_80217090;
+extern int lbl_8026BE9C;
+extern const char lbl_801CA798[];
+extern const char lbl_801CA7A8[];
+extern const Vec3_DB9DC lbl_801CA79C;
+extern void fn_80068114(void);
+extern void fn_80182430(void);
+extern void fn_800930C0(int, int, float);
+extern void fn_8016FD48(int, void *);
+extern void fn_80128E50(int);
+extern Obj_DB9DC *fn_800ADFD8(const char *);
+extern void fn_8016830C(char *, Params_DB9DC *);
+extern void fn_800DB994(void);
+extern void fn_800AED80(int);
+extern void fn_8005D96C(int);
+extern void fn_8005B068(int);
+extern void fn_8003DE8C(Obj_DB9DC *, Vec3_DB9DC *);
+extern void fn_800AEEA8(int);
+extern void fn_800AF118(int);
+extern void fn_8016EE5C(void);
+extern void fn_8015FD18(void);
+extern void fn_8011ADAC(int, int);
+extern void fn_8011A598(void);
+
+void fn_800DB9DC(void) {
+    Obj_DB9DC *obj;
+    Params_DB9DC params;
+    Vec3_DB9DC pos;
+
+    fn_80068114();
+    fn_80182430();
+    fn_800930C0(lbl_80217090.unk1198, 1, 1.0f);
+    fn_800930C0(lbl_80217090.unk119C, 1, 1.0f);
+    fn_800930C0(lbl_80217090.unk11A4, 1, 1.0f);
+    fn_800930C0(lbl_80217090.unk11A8, 1, 1.0f);
+    fn_8016FD48(lbl_80217090.unk114, lbl_80217090.unk13C[0]);
+    fn_8016FD48(lbl_80217090.unk118, lbl_80217090.unk13C[1]);
+    fn_8016FD48(lbl_80217090.unk11C, lbl_80217090.unk13C[2]);
+    fn_8016FD48(lbl_80217090.unk120, lbl_80217090.unk13C[3]);
+    fn_8016FD48(lbl_80217090.unk124, lbl_80217090.unk13C[4]);
+    fn_80128E50(lbl_80217090.unkE0);
+    fn_80128E50(lbl_80217090.unkE3C);
+    fn_80128E50(lbl_80217090.unkE40);
+    fn_80128E50(lbl_80217090.unkE44);
+    fn_80128E50(lbl_80217090.unkE48);
+    fn_80128E50(lbl_80217090.unkE4C);
+    obj = fn_800ADFD8(lbl_801CA798);
+    params = *(Params_DB9DC *)(obj->unk2C + 0xDC);
+    *(float *)&params.f[6] = lbl_80217090.unk117C;
+    fn_8016830C(obj->unk2C, &params);
+    fn_800DB994();
+    fn_800AED80(lbl_8026BE9C);
+    fn_8005D96C(0);
+    fn_8005B068(1);
+    pos = lbl_801CA79C;
+    fn_8003DE8C(fn_800ADFD8(lbl_801CA7A8), &pos);
+    fn_800AEEA8(lbl_80217090.unk14);
+    fn_800AF118(lbl_80217090.unk14);
+    fn_8016EE5C();
+    fn_8016EE5C();
+    fn_8016EE5C();
+    fn_8015FD18();
+    fn_8015FD18();
+    fn_8015FD18();
+    fn_8011ADAC(1, 0);
+    fn_8011A598();
+}

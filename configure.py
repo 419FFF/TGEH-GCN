@@ -292,7 +292,7 @@ config.libs = [
         "cflags": cflags_base,
         "progress_category": "game",
         "objects": [
-            Object(NonMatching, "auto/text_80003300.c"),
+            Object(NonMatching, "auto/text_80003300.c", mw_version="GC/1.3"),
         ],
     },
 ]
