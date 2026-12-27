@@ -1,0 +1,20 @@
+{
+ "GXInit": "library code: GXInit (Nintendo's SDK), as dtk's signatures match it",
+ "GXInitFifoBase": "library code: GXInitFifoBase (Nintendo's SDK), as dtk's signatures match it",
+ "GXInitTexCacheRegion": "library code: GXInitTexCacheRegion (Nintendo's SDK), as dtk's signatures match it",
+ "GXInitTlutRegion": "library code: GXInitTlutRegion (Nintendo's SDK), as dtk's signatures match it",
+ "GXSetCPUFifo": "library code: GXSetCPUFifo (Nintendo's SDK), as dtk's signatures match it",
+ "GXSetGPFifo": "library code: GXSetGPFifo (Nintendo's SDK), as dtk's signatures match it",
+ "GXSetMisc": "library code: GXSetMisc (Nintendo's SDK), as dtk's signatures match it",
+ "OSRegisterResetFunction": "library code: OSRegisterResetFunction (Nintendo's SDK), as dtk's signatures match it",
+ "OSRegisterVersion": "library code: OSRegisterVersion (Nintendo's SDK), as dtk's signatures match it",
+ "PPCMfhid2": "library code: PPCMfhid2 (Nintendo's SDK), as dtk's signatures match it",
+ "PPCMthid2": "library code: PPCMthid2 (Nintendo's SDK), as dtk's signatures match it",
+ "PPCMtwpar": "library code: PPCMtwpar (Nintendo's SDK), as dtk's signatures match it",
+ "__GXFifoInit": "library code: __GXFifoInit (Nintendo's SDK), as dtk's signatures match it",
+ "__GXFlushTextureState": "library code: __GXFlushTextureState (Nintendo's SDK), as dtk's signatures match it",
+ "__GXInitGX": "library code: __GXInitGX (Nintendo's SDK), as dtk's signatures match it",
+ "__GXPEInit": "library code: __GXPEInit (Nintendo's SDK), as dtk's signatures match it",
+ "__GXSetTmemConfig": "library code: __GXSetTmemConfig (Nintendo's SDK), as dtk's signatures match it",
+ "__start": "library code: __start (Nintendo's SDK), as dtk's signatures match it"
+}

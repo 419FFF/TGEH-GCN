@@ -1,0 +1,23 @@
+#include "common.h"
+
+extern int lbl_8026CB40,lbl_8026CB44,lbl_8026AF6C;
+extern int *lbl_8026AF68;
+extern unsigned char lbl_8026CB48,lbl_8023C934[];
+extern int *lbl_8023C998[];
+extern char lbl_801DE0B4[];
+extern void fn_801938C4(int);
+extern void fn_801938F8(int);
+extern void fn_8019388C(int);
+extern void fn_80169CA8(char *,int);
+extern void fn_80169200(int *);
+extern void fn_8018CABC(int,int);
+extern int *fn_80168FFC(int,int,int);
+extern void fn_80133F68(void *,int,int);
+extern int fn_8019383C(void);
+extern void fn_80169C38(void *);
+extern void fn_80183338(void *);
+void fn_80169200(int *p){
+    lbl_8023C998[p[58]]=0;
+    if(p!=lbl_8026AF68) fn_80169C38(p);
+    else fn_80183338(p);
+}

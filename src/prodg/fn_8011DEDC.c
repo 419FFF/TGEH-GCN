@@ -1,0 +1,21 @@
+#include "common.h"
+
+extern void fn_800AF528(void);
+extern char *fn_8011B348(void);
+extern void fn_8016FFF0(void *, void *);
+extern void fn_8016FB30(void *, void *, int);
+extern void fn_8016FEC0(void *);
+extern void fn_8016EFA4(void *, void *);
+extern void fn_8016F350(void *, void *, int);
+extern void fn_8011B3B0(void *);
+extern char *lbl_8026BE9C;
+extern float lbl_8026BE94, lbl_8026A3A4;
+extern char *fn_8011B664(int);
+extern float lbl_801D0394[], lbl_801D0398[];
+int fn_8011DEDC(void *ctx, void **args) {
+    if (*(int *)(fn_8011B664(*(int *)args[1]) + 0x27C))
+        *(float *)args[3] = *lbl_801D0394;
+    else
+        *(float *)args[3] = *lbl_801D0398;
+    return 1;
+}

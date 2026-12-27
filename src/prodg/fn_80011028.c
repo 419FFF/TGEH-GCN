@@ -1,0 +1,71 @@
+#include "common.h"
+
+void fn_80011028(char *obj) {
+    typedef struct { f32 pad[29]; f32 length; } Anim;
+    typedef struct { Anim *anim; f32 time; } Play;
+    typedef struct {
+        s32 active;
+        char state[0x18];
+        s32 x1C;
+        char pad20[0x14];
+        s32 x34;
+        char pad38[0x30];
+        Anim *anim;
+        void *handle;
+        char pad70[0x14];
+        s32 count;
+        char pad88[0x14];
+        s32 frame;
+        char padA0[0x1C8];
+        s32 x268;
+        char pad26C[4];
+        s32 last;
+        char pad274[4];
+        s32 boneA;
+        s32 boneC;
+        s32 boneB;
+    } Data;
+    Data *fn_80169720(int, int, int);
+    void fn_80133F68(void *, int, int);
+    void fn_8004AA00(char *, void *);
+    void fn_80010FA8(char *);
+    void *fn_80042FF0(void *, int, Anim *, char *);
+    void fn_80050318(char *, void *);
+    void fn_8003ED70(char *);
+    s32 fn_800B2E24(char *, char *);
+    void fn_80183C18(char *);
+    extern void *lbl_8026BED4;
+    extern char lbl_801BCB38[];
+    extern char lbl_801BCB44[];
+    extern char lbl_801BCB4C[];
+    extern char lbl_801BCB58[];
+    Data *data;
+    char *sub;
+    Play *play;
+    int n;
+    Anim *anim;
+
+    data = fn_80169720(0x284, 1, 1);
+    *(Data **)(obj + 0x100) = data;
+    fn_80133F68(data, 0, 0x284);
+    sub = (char *)data + 4;
+    play = (Play *)(obj + 0x120);
+    fn_8004AA00(obj, sub);
+    fn_80010FA8(obj);
+    data->frame = 0;
+    data->x34 = data->x1C;
+    anim = play->anim;
+    data->anim = anim;
+    n = (int)(play->time / anim->length) * 2;
+    data->count = n;
+    data->handle = fn_80042FF0(lbl_8026BED4, n, anim, obj);
+    *(s32 *)sub = 0xA;
+    fn_80050318(obj, sub);
+    data->x268 = 0;
+    fn_8003ED70(obj);
+    data->boneA = fn_800B2E24(obj, lbl_801BCB38);
+    data->boneB = fn_800B2E24(obj, lbl_801BCB44);
+    data->boneC = fn_800B2E24(obj, lbl_801BCB4C);
+    fn_80183C18(lbl_801BCB58);
+    data->last = -1;
+}

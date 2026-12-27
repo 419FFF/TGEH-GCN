@@ -1,0 +1,26 @@
+#include "common.h"
+
+extern int lbl_8026AED4, lbl_8026AED8, lbl_8026CB14;
+extern void *lbl_8026CB10, *lbl_8026CB0C, *lbl_8026CB24, *lbl_8026CB1C, *lbl_8026CB20, *lbl_8026CB18;
+extern char lbl_801DDE34[];
+extern void **lbl_80232E54[];
+extern void fn_80164EB0(void *);
+extern void fn_80155D70(void *);
+extern void *fn_8019383C(void);
+extern void *fn_80193C98(void);
+extern void fn_8015F608(void);
+extern void *fn_80193974(void (*)(void),int,int);
+extern void fn_80193AEC(void *,int);
+extern int fn_80176368(const char *,const char *);
+extern void fn_801688B0(void *);
+extern void fn_80169C38(void *);
+void fn_8015EE38(const char *);
+void *fn_8015ED64(const char *);
+void fn_8015EC44(void)
+{
+    if(--lbl_8026AED4==0){
+        fn_80164EB0(lbl_8026CB10);
+        fn_8015EE38(lbl_801DDE34);
+        fn_80155D70(lbl_8026CB0C);
+    }
+}

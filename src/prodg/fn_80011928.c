@@ -1,0 +1,73 @@
+#include "common.h"
+
+void fn_80011928(char *obj) {
+    typedef struct {
+        s32 state;
+        char pad4[0x44];
+        float *x48;
+        char pad4C[0x14];
+        s32 x60;
+        char pad64[0x34];
+        s32 x98;
+        char pad9C[0xE4];
+        s32 x180;
+        char pad184[0xE0];
+        s32 x264;
+        float *x268;
+        float *x26C;
+        float x270;
+        char pad274[4];
+        s32 x278;
+        s32 x27C;
+        s32 x280;
+        s32 x284;
+    } Data;
+    typedef struct { char unk0[0x2C]; s32 model; } Part;
+    Data *fn_80169720(int, int, int);
+    void *fn_80133F68(void *, int, u32);
+    void fn_8004AA00(char *, void *);
+    void fn_80050318(char *, void *);
+    void fn_8003ED70(char *);
+    float *fn_800AE1D0(char *, const char *, int);
+    s32 fn_800B2E24(char *, const char *);
+    void fn_80183C18(const char *);
+    Part *fn_800AE0D8(char *, const char *);
+    s32 fn_80089F94(s32);
+    s32 fn_80129604(char *, const char *);
+    extern char lbl_801BCB98[], lbl_801BCBB0[], lbl_801BCBC8[], lbl_801BCBD8[], lbl_801BCBE0[];
+    extern char lbl_801BCBE4[], lbl_801BCBEC[], lbl_801BCBF4[], lbl_801BCC08[];
+    Data *data;
+    float *m;
+
+    data = fn_80169720(0x288, 1, 1);
+    *(Data **)(obj + 0x100) = data;
+    fn_80133F68(data, 0, 0x288);
+    fn_8004AA00(obj, data);
+    m = (float *)(obj + 0x16C);
+    m[0] = 0.0f;
+    m[1] = 0.0f;
+    m[2] = 0.0f;
+    m[3] = 0.0f;
+    m[4] = 0.0f;
+    m[5] = 0.0f;
+    m[6] = 0.0f;
+    m[7] = 0.0f;
+    m[8] = 0.0f;
+    m[9] = 0.35f;
+    data->x98 = 0;
+    data->x180 = 1;
+    data->state = 4;
+    data->x48 = fn_800AE1D0(obj, lbl_801BCB98, 1);
+    data->x268 = fn_800AE1D0(obj, lbl_801BCBB0, 1);
+    data->x60 = *(s32 *)(obj + 0x120);
+    fn_80050318(obj, data);
+    data->x26C = fn_800AE1D0(obj, lbl_801BCBC8, 3);
+    data->x270 = *data->x26C;
+    fn_8003ED70(obj);
+    data->x264 = fn_800B2E24(obj, lbl_801BCBD8);
+    fn_80183C18(lbl_801BCBE0);
+    data->x278 = fn_80089F94(fn_800AE0D8(obj, lbl_801BCBE4)->model);
+    data->x27C = fn_80089F94(fn_800AE0D8(obj, lbl_801BCBEC)->model);
+    data->x280 = fn_80129604(obj, lbl_801BCBF4);
+    data->x284 = fn_80129604(obj, lbl_801BCC08);
+}
