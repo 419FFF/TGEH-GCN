@@ -2,8 +2,8 @@
 
 | | Functions | Bytes of code |
 |---|---|---|
-| Matched | 4,166 of 5,464 (76.2%) | 1,110,584 of 1,786,756 (62.16%) |
-| Still open | 1,298 | 676,172 |
+| Matched | 4,192 of 5,464 (76.7%) | 1,112,840 of 1,786,756 (62.28%) |
+| Still open | 1,272 | 673,916 |
 
 Matched with AI agents; only code that compiles to the game's bytes counts. No game files are included: you need your own copy.
 
