@@ -445,7 +445,7 @@ void fn_80026C7C(Obj_26C7C *obj, Player_26C7C *p)
 
     fn_80133F68(&query, 0, sizeof(query));
     query.type = 0x17B;
-    query.unk124 = 0.76794487f;
+    query.unk124 = 0.76794493f;
     if (p->swimming) {
         fn_80185E90(&p->accel);
         p->speed = fn_80186070(&p->accel);

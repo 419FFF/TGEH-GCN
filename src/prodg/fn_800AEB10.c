@@ -28,6 +28,6 @@ void fn_800AEB10(void) {
     for (j = 0; j < lbl_8026BF38; j++) {
         fn_80169C38(lbl_8020EC80[j]);
     }
-    lbl_8026A738 = 0;
     lbl_8026BF38 = 0;
+    lbl_8026A738 = 0;
 }

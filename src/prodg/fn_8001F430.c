@@ -93,7 +93,7 @@ void fn_8001F430(void *arg0)
         copyVec(s->pos, p);
     p = fn_800AE1D0(obj, "initialorientation", 0);
     if (p != 0)
-        fn_801878C8(mtx, p[0] / 57.29578f, p[1] / 57.29578f, p[2] / 57.29578f);
+        fn_801878C8(mtx, p[0] / 57.295776f, p[1] / 57.295776f, p[2] / 57.295776f);
     else
         fn_80186948(mtx);
     s->unk38 = 0.0f;

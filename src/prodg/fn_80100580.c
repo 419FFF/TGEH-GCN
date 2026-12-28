@@ -5,7 +5,7 @@ extern int lbl_8026BF2C;
 extern int lbl_8026AAB4;
 extern Work_100580 *lbl_8026C3F4;
 extern int lbl_8026C3F8;
-extern float lbl_8026C3FC, lbl_8026C400;
+extern float lbl_8026C400, lbl_8026C3FC;
 extern int fn_80132F1C(char *dst, const char *fmt, ...);
 extern float *fn_800AE1D0(int obj, const char *name, int n);
 extern int fn_80185B68(void);
@@ -36,6 +36,6 @@ void fn_80100580(void)
     work->unk0 = 0;
     fn_8012C714();
     lbl_8026C3F8 = fn_8015F140("sprites/plasma2.tga", 0);
-    lbl_8026C3FC = lbl_8026C400 = 0.0f;
+    lbl_8026C400 = lbl_8026C3FC = 0.0f;
     fn_8012C77C();
 }

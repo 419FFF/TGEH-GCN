@@ -67,7 +67,7 @@ void fn_800FD798(void)
         if (lbl_8026A880 > start + 2.67f) {
             alpha = (end - lbl_8026A880) * length;
         } else if (lbl_8026A880 > start + 0.33f) {
-            alpha = fn_80185C1C((lbl_8026A880 - 0.33f) * 15.0f / 2.34f) & 1;
+            alpha = fn_80185C1C((lbl_8026A880 - 0.33f) * 15.0f / 2.3400002f) & 1;
         } else if (lbl_8026A880 > start) {
             alpha = (lbl_8026A880 - start) * length;
         }

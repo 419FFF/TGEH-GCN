@@ -132,7 +132,7 @@ void fn_80105AB8(Obj5AB8 *self, Mtx5AB8 *mtx, s32 index) {
             out = &look;
             angle = fn_80185B2C() - 0.5f;
             fn_80133F68(&rot, 0, sizeof(rot));
-            rot.w = angle * 0.34906585f;
+            rot.w = angle * 0.3490659f;
             rot.x = 1.0f;
             fn_80158B90(self->skel, head, &m);
             fn_80186B1C(&m, mtx);
@@ -141,7 +141,7 @@ void fn_80105AB8(Obj5AB8 *self, Mtx5AB8 *mtx, s32 index) {
             set3_5AB8(&rot, 0.0f, 1.0f, 0.0f);
             fn_8018702C(&rot, &m);
             angle = fn_80185B2C() - 0.5f;
-            rot.w = angle * 0.34906585f;
+            rot.w = angle * 0.3490659f;
             fn_80069614(&m, &rot, 0);
             copy4_5AB8(&eye, &m.row[3]);
             {

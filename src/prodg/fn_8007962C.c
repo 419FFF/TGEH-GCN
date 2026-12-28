@@ -157,9 +157,9 @@ void fn_8007962C(s32 input) {
                 lbl_8026C224 = 3;
             } else if (result == 3 || result == 4) {
                 fn_80079154(2);
-                lbl_8026BBB4 = 0;
-                lbl_8026BC94 = 0xE;
                 lbl_8026BC78 = 0;
+                lbl_8026BC94 = 0xE;
+                lbl_8026BBB4 = 0;
             }
         }
     } else if (input == -2) {

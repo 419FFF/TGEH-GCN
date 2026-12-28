@@ -190,7 +190,7 @@ void fn_800EDCFC(void)
     fn_800F0BAC(lbl_8021CAB4.room->model, lbl_8021CAB4.unk18);
     fn_800F04E8(lbl_8021CAB4.room, 6, 8);
 
-    fn_801878C8(lbl_8021D5F0, 0.0f, -1.5707963f, 0.0f);
+    fn_801878C8(lbl_8021D5F0, 0.0f, -1.5707964f, 0.0f);
     fn_800EF2E8(&lbl_8021D620);
     CopyVec_EDCFC(&lbl_8021D674, &lbl_8021D620);
     fn_800F0A98(lbl_8021D5F0, *(int *)((char *)&lbl_8021D620 - 0x34));

@@ -125,7 +125,7 @@ s32 fn_8004065C(NavAgent *agent, NavVec4 *pos, NavVec4 *target)
         dirs[2 * i + 1].y = dirs[0].y;
         dirs[2 * i + 2].x = dirs[0].x;
         dirs[2 * i + 2].y = dirs[0].y;
-        angle = (f32)(i + 1) * 1.5707963f / (f32)steps;
+        angle = (f32)(i + 1) * 1.5707965f / (f32)steps;
         fn_80005EFC(&dirs[2 * i + 1], -angle);
         fn_80005EFC(&dirs[2 * i + 2], angle);
     }

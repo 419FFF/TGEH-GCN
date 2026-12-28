@@ -38,7 +38,7 @@ int fn_8015670C(Obj8015670C *obj)
         {
             float frame = fn_801561C8(obj, 0);
             int end = obj->loopFrame;
-            if (frame >= (float)end - 1.0f) {
+            if (frame >= (float)end - 0.01f) {
                 mode = 0;
             }
         }

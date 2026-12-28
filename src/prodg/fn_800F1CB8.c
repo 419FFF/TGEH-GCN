@@ -28,7 +28,7 @@ void fn_800F1CB8(void)
         step -= *(short *)(lbl_8026BEAC->table + 0x130);
     }
     if (step != 0)
-        fn_80128CEC(fn_80129604(menu->sounds, "HUDNoise_MenuMove"), 0);
+        fn_80128CEC(fn_80129604(menu->sounds, "SFX_bombleftright"), 0);
     next = (menu->dir + step + 4) % 4;
     if (next != menu->dir)
         fn_800F1D6C(next);

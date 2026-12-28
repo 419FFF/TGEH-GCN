@@ -83,7 +83,7 @@ void fn_80103E30(void)
         lbl_80223D8C.y = pos.y;
         lbl_80223D8C.z = pos.z;
         lbl_8026C414 = 1;
-        lbl_8026C404 = lbl_8026C408 = lbl_8026C438->height;
+        lbl_8026C408 = lbl_8026C404 = lbl_8026C438->height;
     } else {
         lbl_8026C404 = lbl_8026C408;
         lbl_8026C408 = lbl_8026C438->height;
@@ -104,7 +104,7 @@ void fn_80103E30(void)
 
     fn_80186980(&view);
     copyVec(view.m[3], &pos.x);
-    setVec(&polar, 1090.0f, 1.308997f, cam->view->fov / 57.2958f);
+    setVec(&polar, 1090.0f, 1.308997f, cam->view->fov / 57.295776f);
     fn_800041A4(&view, &camMtx, &polar);
     fn_8016FB30(lbl_8026C218, &camMtx, 0);
     cam->view->fov = -30.0f;

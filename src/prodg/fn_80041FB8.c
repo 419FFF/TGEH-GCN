@@ -85,7 +85,7 @@ s32 fn_80041FB8(Actor80041FB8 *self, f32 *ranges, f32 range, f32 offset, s32 fla
     a.y = 0.0f;
     b.y = 0.0f;
     fn_80185E34(&d, &b, &a);
-    if (height < self->radius || fn_8018597C(height, fn_80186070(&d)) <= 0.174533f)
+    if (height < self->radius || fn_8018597C(height, fn_80186070(&d)) <= 0.17453294f)
         result |= 0x20;
     if ((flags & 8) || !fn_80003E3C(lbl_8026BE9C)) {
         if (result & 0x20) {

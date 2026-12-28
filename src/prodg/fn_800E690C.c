@@ -129,8 +129,8 @@ void fn_800E690C(void)
             switch (t->state) {
             case 0:
                 t->angle += 0.35f;
-                if (t->angle >= 3.14159265f) {
-                    t->angle = 3.14159265f;
+                if (t->angle >= 3.141593f) {
+                    t->angle = 3.141593f;
                     t->state = 1;
                 }
                 break;

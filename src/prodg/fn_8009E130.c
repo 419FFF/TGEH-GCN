@@ -24,8 +24,8 @@ typedef struct {
 } Entry9E130;
 extern Entry9E130 lbl_8020674C[];
 extern int lbl_8026BEE8;
-extern int lbl_8026BDC0;
 extern int lbl_8026BDC4;
+extern int lbl_8026BDC0;
 extern void *fn_80133F68(void *, int, int);
 extern Obj9E130 *fn_801758E4(const char *, Desc9E130 *);
 extern int fn_8015D71C(const char *, int, Obj9E130 *, int);
@@ -56,6 +56,6 @@ void fn_8009E130(void) {
         lbl_8020674C[i].unkC = 0;
         lbl_8020674C[i].unk10 = 0;
     }
-    lbl_8026BDC0 = 0;
     lbl_8026BDC4 = 0;
+    lbl_8026BDC0 = 0;
 }

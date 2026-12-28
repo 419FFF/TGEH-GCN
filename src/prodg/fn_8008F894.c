@@ -17,8 +17,8 @@ extern State_8F894 lbl_80200744[];
 extern const char lbl_801C4C88[];
 extern const char lbl_801C4C64[];
 extern int lbl_8026BEE8;
-extern int lbl_8026BD38;
 extern int lbl_8026BD3C;
+extern int lbl_8026BD38;
 extern void fn_80133F68(void *, int, int);
 extern Obj_8F894 *fn_801758E4(const char *, Desc_8F894 *);
 extern int fn_8015D71C(const char *, int, Obj_8F894 *, int);
@@ -45,6 +45,6 @@ void fn_8008F894(void) {
     fn_801762B8(lbl_80200744->unk0, lbl_80200744->unk4);
     fn_8015D95C(lbl_80200744->unk4);
     fn_8016F350(lbl_8026BEE8, lbl_80200744->unk0, 8);
-    lbl_8026BD38 = 0;
     lbl_8026BD3C = 0;
+    lbl_8026BD38 = 0;
 }

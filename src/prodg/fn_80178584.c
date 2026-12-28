@@ -36,7 +36,7 @@ void fn_80178584(Chan80178584 *c)
         break;
     case 0:
     case 3:
-        c->unk14 = (int)fn_8018566C(fn_80185710((float)c->unk81 * 2.0f * 3.1415927f * 0.015625f) * 256.0f);
+        c->unk14 = (int)fn_8018566C(fn_80185710((float)c->unk81 * 2.0f * 3.141592f * 0.015625f) * 256.0f);
         break;
     }
     c->unk14 = (c->unk14 * c->depth) >> 6;

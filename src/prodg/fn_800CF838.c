@@ -82,7 +82,7 @@ extern float lbl_802161EC[], lbl_8021622C[], lbl_8021626C[];
 extern float lbl_802162AC[][16], lbl_8021636C[][16], lbl_8021642C[][16];
 extern ClumpCF838 *lbl_802161B8[];
 extern VecCF838 lbl_802161C4;
-extern int lbl_8026A8B8, lbl_8026A8C0, lbl_8026A8D8;
+extern int lbl_8026A8C0, lbl_8026A8D8, lbl_8026A8B8;
 extern float lbl_8026BE94;
 extern char *lbl_8026BE9C;
 extern RoomCF838 *lbl_8026C2BC;
@@ -159,9 +159,9 @@ void fn_800CF838(void)
         object->unk14 = 2;
     }
 
-    lbl_8026A8B8 = 0;
     lbl_8026A8C0 = 0;
     lbl_8026A8D8 = 0;
+    lbl_8026A8B8 = 0;
     {
         static const VecCF838 start = { 0.0f, 0.0f, 100.0f };
         char *doors[4] = { "bossdoor", "bossdoor1", "bossdoor2", "bossdoor3" };

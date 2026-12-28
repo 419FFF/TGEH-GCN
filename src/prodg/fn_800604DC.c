@@ -28,7 +28,7 @@ void fn_800604DC(void)
     bone = fn_80158AF4(lbl_8026BE9C->model, "waist");
     fn_80158B90(lbl_8026BE9C->model, bone, &m3);
     fn_80186A68(&m1, &m3, &m0);
-    fn_8016FFF0(fn_800ADFD8("edgar")->node, &m2);
+    fn_8016FFF0(fn_800ADFD8("wagroth")->node, &m2);
     a.x = m1.m[3][0];
     a.y = m1.m[3][1];
     a.z = m1.m[3][2];

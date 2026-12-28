@@ -14,11 +14,11 @@ void fn_800A1E04(void) {
     extern void fn_8018FE60(void);
     extern s32 fn_8017049C(Desc *);
     extern s32 lbl_8026A6A8;
-    extern s32 lbl_8026A6AC;
+    extern s32 lbl_8026BDFC;
     extern s32 lbl_8026BDE4;
     extern s32 lbl_8026BDE8;
-    extern s32 lbl_8026BDFC;
     extern s32 lbl_8026BE10;
+    extern s32 lbl_8026A6AC;
     Desc desc;
 
     if (lbl_8026A6A8 == 0) {
@@ -29,9 +29,9 @@ void fn_800A1E04(void) {
         desc.unk8 = 0;
         lbl_8026BDE4 = fn_8017049C(&desc);
         lbl_8026BDE8 = fn_8017049C(&desc);
-        lbl_8026A6AC = 0;
         lbl_8026BDFC = 0;
         lbl_8026BE10 = 0;
+        lbl_8026A6AC = 0;
     }
     lbl_8026A6A8++;
 }

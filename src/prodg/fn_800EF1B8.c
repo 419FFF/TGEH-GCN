@@ -32,8 +32,8 @@ void fn_800EF1B8(ObjEF1 *self, MtxEF1 *mtx)
     lbl_8021CAB4.slots[idx].used = 1;
     self->time = 0.0f;
     self->state = 5;
-    self->angle = fn_800ABAC8() * 0.698132f * 2.0f - 0.698132f;
-    self->angle += (self->angle < 0.0f) ? -0.349066f : 0.349066f;
+    self->angle = fn_800ABAC8() * 0.6981317f * 2.0f - 0.6981317f;
+    self->angle += (self->angle < 0.0f) ? -0.34906587f : 0.34906587f;
     fn_801878C8(mtx, 0.0f, 0.0f, self->angle);
     CopyEF1((Vec4EF1 *)mtx->m[3], &lbl_8021CAB4.slots[i].pos);
 }

@@ -244,9 +244,9 @@ void fn_801175B0(void)
         }
         fn_800AEEA8(lbl_8026BE9C);
         fn_800CCFD4();
-        lbl_8026C5AC = 0.0f;
-        lbl_8026C5B0 = 1;
         lbl_8026C590 = 0.0f;
+        lbl_8026C5B0 = 1;
+        lbl_8026C5AC = 0.0f;
         break;
     }
     case 1:
@@ -279,7 +279,7 @@ void fn_801175B0(void)
         fn_80186980(&world);
         vecSet175B0(world.m[3], -center.x, -center.y, -center.z);
         fn_80186980(&rot);
-        fn_801878C8(&rot, 0.0f, lbl_8026C5AC * -1.884954f, 0.0f);
+        fn_801878C8(&rot, 0.0f, lbl_8026C5AC * -1.8849541f, 0.0f);
         fn_80186B1C(&world, &rot);
         vecAdd175B0(world.m[3], &center.x);
         fn_8016FD48(lbl_8026C5A4, &world);
@@ -354,10 +354,10 @@ void fn_801175B0(void)
             }
         }
         if (button175B0(lbl_8026C1E4)) {
-            lbl_8026C5AC = 0.0f;
+            lbl_8026C590 = 0.0f;
             lbl_8026C5B0 = 8;
             lbl_8026C58C = 50.0f;
-            lbl_8026C590 = 0.0f;
+            lbl_8026C5AC = 0.0f;
             fn_8016FFF0(lbl_80225F58[0]->node, &m);
             vecSet175B0(&offset.x, 0.0f, 0.0f, 100.0f);
             fn_8018702C(&offset, &m);

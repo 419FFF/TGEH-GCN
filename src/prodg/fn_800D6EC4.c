@@ -237,8 +237,8 @@ void fn_800D6EC4(void)
         fn_800B31A8(lbl_8026C334, 1, 0, 0xFFFF, 24.0f, 0.0f);
         state->state = 7;
         lbl_8026A91C = -0.5f;
-        lbl_8026A904 = 0;
         lbl_8026A900 = 0;
+        lbl_8026A904 = 0;
         break;
     case 7: {
         static const Vec_6EC4 white = { 0.0f, 1.0f, 0.0f, 1.0f };

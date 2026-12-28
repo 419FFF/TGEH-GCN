@@ -59,7 +59,7 @@ void fn_80100DF4(Manager_100DF4 *mgr, Entry_100DF4 *entry, f32 time)
     }
     fn_80100CCC(mgr, entry);
     fn_80186980(mtx);
-    fn_8016FFF0(fn_800AE0D8(entry->name, "Root")->model, other);
+    fn_8016FFF0(fn_800AE0D8(entry->name, "respawn")->model, other);
     copy_100DF4(&pos, &lbl_8026BE9C->pos.x);
     pos.y = 0.0f;
     fn_80185DC8(other[3], &pos);

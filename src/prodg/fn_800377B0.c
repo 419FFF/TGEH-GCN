@@ -2,7 +2,7 @@
 
 typedef struct { char pad[2]; unsigned short unk2; char pad4[0x10]; int unk14; } S_800377B0_I;
 typedef struct { int unk0; char pad4[0x330]; int unk334; int unk338; float unk33C; } S_800377B0;
-extern int lbl_8026BE9C, lbl_8026BEA8, lbl_8026B900, lbl_8026B8EC, lbl_8026C744;
+extern int lbl_8026BE9C, lbl_8026BEA8, lbl_8026B8EC, lbl_8026B900, lbl_8026C744;
 extern unsigned int lbl_8026C6AC;
 extern S_800377B0_I **lbl_8026C6B0;
 extern char lbl_801E0FE4[];
@@ -26,8 +26,8 @@ void fn_800377B0(void *arg0, S_800377B0 *p) {
             fn_801267A4(0, 0, lbl_801E0FE4);
         }
         fn_800B7694(1);
-        lbl_8026B900 = 1;
         lbl_8026B8EC = 1;
+        lbl_8026B900 = 1;
         for (i = 0; i < lbl_8026C6AC; i++) {
             S_800377B0_I *item = lbl_8026C6B0[i];
 

@@ -471,7 +471,7 @@ void fn_80029230(World_9230 *world, Self_9230 *self)
     QueryClear_9230(&query);
     result = &query;
     query.type = 0x1F2;
-    query.slope = 0.767945f;
+    query.slope = 0.76794493f;
     if (!fn_800CCCA4(5) && jump->state != 8) {
         query.type |= 4;
     }
@@ -641,13 +641,13 @@ void fn_80029230(World_9230 *world, Self_9230 *self)
         case 3:
             if (query.unk11C == *lbl_8026B8D0[0]) {
                 self->state = 0x37;
-                self->param.path.p = fn_800AE600(lbl_8026BF2C, "BE984") + 4;
+                self->param.path.p = fn_800AE600(lbl_8026BF2C, "RopeSlide1") + 4;
                 self->param.path.q = lbl_8026B8D0[0];
                 return;
             }
             if (query.unk11C == *lbl_8026B8D4[0]) {
                 self->state = 0x37;
-                self->param.path.p = fn_800AE600(lbl_8026BF2C, "BE990") + 4;
+                self->param.path.p = fn_800AE600(lbl_8026BF2C, "RopeSlide2") + 4;
                 self->param.path.q = lbl_8026B8D4[0];
                 return;
             }
@@ -655,7 +655,7 @@ void fn_80029230(World_9230 *world, Self_9230 *self)
         case 7:
             if (query.unk11C == *lbl_8026B8D0[0]) {
                 self->state = 0x37;
-                self->param.path.p = fn_800AE600(lbl_8026BF2C, "BE984") + 4;
+                self->param.path.p = fn_800AE600(lbl_8026BF2C, "RopeSlide1") + 4;
                 self->param.path.q = lbl_8026B8D0[0];
                 return;
             }
@@ -783,7 +783,7 @@ void fn_80029230(World_9230 *world, Self_9230 *self)
             fn_80023C8C(self, &end, &start, 0, 0.2f);
         } else if (query.normal.y < -0.7f) {
             f32 frame = fn_800B3A64(world->anim);
-            f32 limit = (int)*fn_800AE1D0(world, "BE99C", 0);
+            f32 limit = (int)*fn_800AE1D0(world, "TopOfJumpFrame", 0);
 
             if (frame < limit) {
                 fn_800B3A9C(world->anim, limit);

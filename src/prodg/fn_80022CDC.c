@@ -86,7 +86,7 @@ int fn_80022CDC(void *obj, Player22CDC *self)
             Player22CDC *player = lbl_8026BE9C->player;
 
             fn_80093948(0, 1);
-            fn_80022C34("");
+            fn_80022C34("nightvisionloop");
             fn_80170440(player->shadow, 0);
             player->carrying = 0;
             player->state = 0x57;

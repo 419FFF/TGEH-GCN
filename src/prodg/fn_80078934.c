@@ -83,8 +83,8 @@ extern s32 lbl_8026BC60;
 extern s32 lbl_8026BC58;
 extern s32 lbl_8026BC7C;
 extern s32 lbl_8026BC80;
-extern f32 lbl_8026BC48;
 extern f32 lbl_8026BC44;
+extern f32 lbl_8026BC48;
 
 extern void fn_8012C714(void);
 extern void fn_80129A64(void);
@@ -239,7 +239,7 @@ void fn_80078934(void)
     fn_800B31A8(lbl_8026BC58, 2, 126, 284, 30.0f, 0.2f);
     lbl_8026BC7C = fn_80129850("Cogs Turning.wav");
     lbl_8026BC80 = fn_80129850("Cogs Turning2.wav");
-    lbl_8026BC48 = 0.0f;
     lbl_8026BC44 = 0.0f;
+    lbl_8026BC48 = 0.0f;
     fn_8012C77C();
 }

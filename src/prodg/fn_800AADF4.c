@@ -332,7 +332,7 @@ void fn_800AADF4(void)
     case 7:
         fn_800669A4();
         if (fn_80066F6C() == 1 || fn_80066F6C() == 4 || fn_80066F6C() == 3)
-            lbl_8026BF1C = 1.0f;
+            lbl_8026BF1C = (-1.0f);
         else
             lbl_8026BF1C = 0.0f;
         break;
@@ -359,7 +359,7 @@ void fn_800AADF4(void)
     if (lbl_8026BEC8 == 5)
         fn_800C198C();
     if (lbl_8026BF1C < 0.0f || (lbl_8026A71C && !fn_8005FCE4())) {
-        v.w = 0.5f;
+        v.w = 1.0f;
         fn_800A9B64(&v);
     }
     fn_80064248();
@@ -367,7 +367,7 @@ void fn_800AADF4(void)
     fn_80125DF4();
     if (lbl_8026BF1C > 0.0f) {
         v.w = lbl_8026BF1C;
-        lbl_8026BF1C -= 0.1f;
+        lbl_8026BF1C -= 0.05f;
         if (lbl_8026BF1C < 0.0f)
             lbl_8026BF1C = 0.0f;
         fn_800A9B64(&v);

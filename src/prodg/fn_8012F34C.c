@@ -84,10 +84,10 @@ void fn_8012F34C(void) {
     u32 j;
     char name[0x40];
 
-    lbl_8026C778 = 0;
     lbl_8026C774 = 0;
     lbl_8026C6AC = 0;
     lbl_8026C6B0 = 0;
+    lbl_8026C778 = 0;
 
     for (i = 0; i < lbl_8026A738; i++) {
         if (lbl_8020AE00[i] != NULL) {

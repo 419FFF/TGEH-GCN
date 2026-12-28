@@ -97,7 +97,7 @@ void fn_800B96CC(void)
         break;
     case 11:
         fn_8012C714();
-        fn_80183ABC("cd:\\gc\\frontend\\load", "");
+        fn_80183ABC("resource/startup.hog", "");
         lbl_8026C23C = fn_800C53E8(lbl_801C70B8);
         fn_80183B24("");
         fn_8012C77C();

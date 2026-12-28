@@ -20,7 +20,7 @@ void fn_8004C474(void *a, Obj_8004C474 *obj)
     obj->time = 0.0f;
     value = fn_800AE1D0(a, "maxattackangle", 0);
     if (value) {
-        angle = *value * 3.14159274f / 180.0f;
+        angle = *value * 3.141593f / 180.0f;
     } else {
         angle = 1.04719758f;
     }

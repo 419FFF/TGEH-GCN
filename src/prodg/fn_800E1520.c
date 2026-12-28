@@ -103,7 +103,7 @@ void fn_800E1520(void)
             fn_8017060C(lbl_802182BC.path + 4, &pos, &dir, along);
             angle = fn_8018597C(dir.x, dir.z);
             fn_80186980(&local);
-            fn_80187790(&local, angle + 1.5707963f);
+            fn_80187790(&local, angle + 1.5707964f);
             off.x = lbl_802182BC.ent[i].x;
             off.y = lbl_802182BC.ent[i].y + lbl_802182BC.ent[i].baseY;
             off.z = 0.0f;
@@ -125,7 +125,7 @@ void fn_800E1520(void)
                 if (i > 21) {
                     fn_80187790(&turn, 3.1415927f);
                 } else {
-                    fn_80187790(&turn, 1.5707963f);
+                    fn_80187790(&turn, 1.5707964f);
                 }
                 fn_80186A68(&tmp, &turn, &base);
                 fn_80186980(&turn);

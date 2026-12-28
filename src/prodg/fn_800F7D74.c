@@ -120,7 +120,7 @@ void fn_800F7D74(void)
     case 1:
         fn_80185E34(&delta, squisher->goal, squisher->part.mtx[3]);
         fn_80186448(&offset, &delta, 0.5f);
-        if (fn_80186070(&offset) > 1.0f) {
+        if (fn_80186070(&offset) > 10.0f) {
             fn_80185D18(squisher->part.mtx[3], &offset);
         } else {
             squisher->state = 2;
@@ -140,7 +140,7 @@ void fn_800F7D74(void)
     case 4:
         fn_80185E34(&delta, squisher->goal, squisher->part.mtx[3]);
         fn_80186448(&offset, &delta, 0.5f);
-        if (fn_80186070(&offset) > 1.0f) {
+        if (fn_80186070(&offset) > 10.0f) {
             fn_80185D18(squisher->part.mtx[3], &offset);
         } else {
             fn_80128CEC(fn_80129604(lbl_8026C3D8->sounds, "marblesquish"), 0);
@@ -184,7 +184,7 @@ void fn_800F7D74(void)
                 }
                 if (game->marbleState == 7) {
                     game->marbleState = 8;
-                    setVec800F7D74(&game->marbleVel, -20.0f, 50.0f, 0.0f);
+                    setVec800F7D74(&game->marbleVel, -15.0f, 50.0f, 0.0f);
                 }
             }
         }
@@ -206,11 +206,11 @@ void fn_800F7D74(void)
     case 3:
         arm->state = 4;
         arm->speed = 0.0f;
-        arm->angle = 30.0f;
+        arm->angle = 0.5235988f;
         if (game->ballState == 2) {
             game->ballState = 3;
-            game->ballSpin = -(fn_800ABAC8() * 20.0f + 1.0f) / 57.295776f;
-            setVec800F7D74(&game->ballVel, -20.0f, 10.0f, 0.0f);
+            game->ballSpin = -(fn_800ABAC8() * 20.0f + 10.0f) / 57.295776f;
+            setVec800F7D74(&game->ballVel, -15.0f, 40.0f, 0.0f);
         }
         break;
     case 4:

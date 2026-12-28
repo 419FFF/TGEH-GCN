@@ -21,7 +21,7 @@ typedef struct {
 
 extern Puzzle_800E8CB4 lbl_80218E2C;
 extern int lbl_8026A980, lbl_8026A984, lbl_8026A988, lbl_8026A98C;
-extern f32 lbl_8026A990, lbl_8026A99C, lbl_8026A9A0, lbl_8026A9B8;
+extern f32 lbl_8026A990, lbl_8026A99C, lbl_8026A9B8, lbl_8026A9A0;
 extern int lbl_8026A9B4, lbl_8026C398, lbl_8026C39C;
 extern void *lbl_8026BF2C;
 extern int lbl_8021A8A4[];
@@ -51,11 +51,11 @@ void fn_800E8CB4(void)
 
     fn_80133F68(&lbl_80218E2C, 0, sizeof(lbl_80218E2C));
     lbl_80218E2C.cube = fn_800ADFD8("hellraisercube");
-    lbl_80218E2C.cube2 = fn_800ADFD8("hellraisercube_dummy");
+    lbl_80218E2C.cube2 = fn_800ADFD8("hellraisercubeLOD");
     lbl_80218E2C.unk1AD8 = 0.0f;
-    lbl_8026A9A0 = 1.0f;
-    lbl_8026A9B4 = 4;
     lbl_8026A9B8 = 1.0f;
+    lbl_8026A9B4 = 4;
+    lbl_8026A9A0 = 1.0f;
     lbl_80218E2C.unk19F0 = 1;
     lbl_8026C398 = 0;
     lbl_8026C39C = 0;

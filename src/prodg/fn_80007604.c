@@ -269,8 +269,8 @@ void fn_80007604(Obj *self)
 
             shot->scale = 1.0f;
             shot->growth = (shot->targetScale - 1.0f) * 8.0f * lbl_8026A710;
-            yaw = fn_80185B2C() * 0.01745329252f + -0.00872664626f;
-            pitch = fn_80185B2C() * 0.01745329252f + -0.00872664626f;
+            yaw = fn_80185B2C() * 0.017453294f + -0.008726647f;
+            pitch = fn_80185B2C() * 0.017453294f + -0.008726647f;
             switch (shot->type) {
             case 1:
                 yaw += 0.05235987756f;
@@ -280,11 +280,11 @@ void fn_80007604(Obj *self)
                 break;
             case 3:
                 yaw += 0.02617993878f;
-                pitch += 0.0436332313f;
+                pitch += 0.043633234f;
                 break;
             case 4:
                 yaw += -0.02617993878f;
-                pitch += 0.0436332313f;
+                pitch += 0.043633234f;
                 break;
             }
             {

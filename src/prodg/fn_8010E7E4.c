@@ -39,7 +39,7 @@ void fn_8010E7E4(void)
     extern s32 lbl_8026AB44;
     extern s32 lbl_8026AB48;
     extern void *lbl_8026C4AC;
-    extern s32 lbl_8026C4B0;
+    extern s32 lbl_8026C4EC;
     extern void *lbl_8026C4B4;
     extern void *lbl_8026C4D0[2];
     extern f32 lbl_8026C4D8;
@@ -47,7 +47,7 @@ void fn_8010E7E4(void)
     extern void *lbl_8026C4E0;
     extern void *lbl_8026C4E4;
     extern void *lbl_8026C4E8;
-    extern s32 lbl_8026C4EC;
+    extern s32 lbl_8026C4B0;
     extern f32 lbl_8026C4F8;
     extern f32 lbl_8026C4FC;
     extern void *lbl_8026CB74;
@@ -127,6 +127,6 @@ void fn_8010E7E4(void)
     lbl_8026C4E4 = fn_8015F140("sprites/pauseicons2.tga", 0);
     lbl_8026C4E8 = fn_8015F140("sprites/pauseicons3.tga", 0);
     fn_8012C77C();
-    lbl_8026C4EC = 0;
     lbl_8026C4B0 = 0;
+    lbl_8026C4EC = 0;
 }

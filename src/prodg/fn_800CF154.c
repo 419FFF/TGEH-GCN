@@ -67,7 +67,7 @@ void fn_800CF154(void)
         if (lbl_8026C2F0 > 0.5f) {
             if (fn_800CF5F4()) {
                 lid->state = 2;
-                lid->speed = -0.034906585f;
+                lid->speed = -0.03490659f;
                 fn_800CF454();
             }
         } else {

@@ -81,8 +81,8 @@ void fn_80079E5C(s32 arg0)
         } else {
             lbl_8026BBB8 = 0;
         }
-        lbl_8026BBBC = 0;
         lbl_8026BBC0 = 0;
+        lbl_8026BBBC = 0;
     }
     if (lbl_8026A558 > 1 && arg0 == -3) {
         if (lbl_8026A558 > 5) {
@@ -102,8 +102,8 @@ void fn_80079E5C(s32 arg0)
             } else if (result == 3 || result == 4) {
                 fn_80079154(2);
                 lbl_8026BC94 = 0xE;
-                lbl_8026A558 = 0;
                 lbl_8026BC78 = 0;
+                lbl_8026A558 = 0;
             }
         } else {
             lbl_8026A558++;

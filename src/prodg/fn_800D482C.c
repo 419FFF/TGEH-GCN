@@ -48,7 +48,7 @@ void fn_800D482C(D482CVec *p1, D482CVec *p2)
             m[3][0] = v.x;
             m[3][1] = v.y;
             m[3][2] = v.z;
-            fn_8009E998("GLOW_BlueImpact", lbl_8026BE9C, m, 0, 0);
+            fn_8009E998("LightningSmoke", lbl_8026BE9C, m, 0, 0);
         }
         lbl_8026C33C++;
     }

@@ -266,7 +266,7 @@ void fn_80038678(Obj38678 *obj, Player38678 *p)
 
         fn_80133F68(&col, 0, sizeof(Col38678));
         col.type = 0x17b;
-        col.unk124 = 0.767945f;
+        col.unk124 = 0.76794493f;
         if (p->unk1DC || p->unk1E0) {
             fn_801863D0(&p->vel, 0.35f);
             p->unk208 = fn_80186070(&p->vel);

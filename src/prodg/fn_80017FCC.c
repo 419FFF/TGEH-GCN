@@ -27,7 +27,7 @@ void fn_80017FCC(Obj_80017FCC *obj)
             if (sound) {
                 fn_80128CEC(sound, 0);
             }
-            data->timer = fn_800ABAC8() * 5.0f + 5.0f;
+            data->timer = fn_800ABAC8() * 10.0f + 10.0f;
         }
     }
 }

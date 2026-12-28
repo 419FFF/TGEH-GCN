@@ -58,16 +58,16 @@ void fn_8016C04C(Material *m, char **list)
             } else if (fn_80176368((char *)p, "ENV4") == 0) {
                 strcpy(m->names[3], "spherical");
             } else if (fn_80176368((char *)p, "CEL1") == 0) {
-                strcpy(m->names[0], "linearenv");
+                strcpy(m->names[0], "celshader");
                 m->flags |= 0x10;
             } else if (fn_80176368((char *)p, "CEL2") == 0) {
-                strcpy(m->names[1], "linearenv");
+                strcpy(m->names[1], "celshader");
                 m->flags |= 0x10;
             } else if (fn_80176368((char *)p, "CEL3") == 0) {
-                strcpy(m->names[2], "linearenv");
+                strcpy(m->names[2], "celshader");
                 m->flags |= 0x10;
             } else if (fn_80176368((char *)p, "CEL4") == 0) {
-                strcpy(m->names[3], "linearenv");
+                strcpy(m->names[3], "celshader");
                 m->flags |= 0x10;
             } else if (fn_80176368((char *)p, "LIT") == 0) {
                 m->flags |= 0x10;

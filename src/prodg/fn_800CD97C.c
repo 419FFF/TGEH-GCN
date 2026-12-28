@@ -20,7 +20,7 @@ float fn_800CD97C(float a, float b) {
         else
             d = b - a + 6.2831855f;
     }
-    if (fn_8018566C(d) < 0.0017453292f)
+    if (fn_8018566C(d) < 0.0017453294f)
         d = 0.0f;
     return d;
 }

@@ -17,9 +17,9 @@ typedef struct {
     float x50;
 } Info_8009AF68;
 extern int lbl_8026A670;
-extern int lbl_8026A674;
-extern int lbl_8026A678;
 extern int lbl_8026A67C;
+extern int lbl_8026A678;
+extern int lbl_8026A674;
 extern int lbl_8026BD90;
 extern float lbl_8026BD94;
 extern const char lbl_801C5740[];
@@ -45,7 +45,7 @@ void fn_8009AF68(void) {
         lbl_802052CC.x18 = 3;
         lbl_8026A670 = fn_80169720(0x150, 1, 1);
         lbl_8026BD94 = 0.0f;
-        lbl_8026A67C = 0;
         lbl_8026A674 = 0;
+        lbl_8026A67C = 0;
     }
 }

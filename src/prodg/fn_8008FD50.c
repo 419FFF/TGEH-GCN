@@ -26,8 +26,8 @@ extern int lbl_8026BD48;
 extern int lbl_8026BD4C;
 extern unsigned char* lbl_8026BD50;
 extern int lbl_8026BD54;
-extern float lbl_8026BD58;
 extern float lbl_8026BD5C;
+extern float lbl_8026BD58;
 
 Sub_8008FD50* fn_800A62EC(Obj_8008FD50*);
 void* fn_80169720(int, int, int);
@@ -103,7 +103,7 @@ void fn_8008FD50(Arg_8008FD50* arg)
             }
         }
         fn_8013A76C(lbl_8026BD50, size);
-        lbl_8026BD58 = lbl_8026BD5C = 0.0f;
+        lbl_8026BD5C = lbl_8026BD58 = 0.0f;
     }
     lbl_8026BD54++;
 }

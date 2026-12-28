@@ -12,10 +12,7 @@ void fn_801837E0(short, short);
 void fn_8007AA74(int arg0) {
     if (arg0 != -2 && arg0 != -3) {
         if (arg0 == -1) {
-            lbl_8026BBCC = lbl_80213140.unk105D;
-            lbl_8026BBD0 = lbl_80213140.unk105E;
-            lbl_8026BBC4 = lbl_8026BBCC;
-            lbl_8026BBC8 = lbl_8026BBD0;
+            lbl_8026BBCC = lbl_8026BBC4 = lbl_80213140.unk105D; lbl_8026BBD0 = lbl_8026BBC8 = lbl_80213140.unk105E;
         } else if (arg0 & 0x40) {
             lbl_8026BBCC--;
         } else if (arg0 & 0x80) {

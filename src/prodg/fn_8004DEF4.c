@@ -166,7 +166,7 @@ void fn_8004DEF4(Actor8004DEF4 *actor, Patrol8004DEF4 *p)
         fn_8003F294(p->model, p->unk140);
         fn_8003F184(p->model, 1, 0);
         if (!fn_8003FBA0(p->model, p->unk184)) {
-            fn_80040B00(p->model, p->unk190, *p->unk4C, lbl_8026A710, p->unk88, 1.0f);
+            fn_80040B00(p->model, p->unk190, *p->unk4C, lbl_8026A710, p->unk88, 3.4028235e+38f);
             fn_8003EDEC(actor, p->unk48, 1);
             p->state = 0x29;
         } else {

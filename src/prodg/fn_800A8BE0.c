@@ -108,8 +108,8 @@ void fn_800A8BE0(void)
     lbl_8026A6F8->material.unk44 = 0;
     lbl_8026A6F8->material.unk4C = 0;
     lbl_8026A6F8->buffer = fn_8018FE68(lbl_8026A6F8->count);
-    lbl_8026A6F8->rangeY = 2000.0f;
-    lbl_8026A6F8->rangeXZ = 500.0f;
+    lbl_8026A6F8->rangeY = 500.0f;
+    lbl_8026A6F8->rangeXZ = 2000.0f;
 
     for (i = 0; i < lbl_8026A6F8->count; i++) {
         lbl_8026A6F8->pos[i].x = range800A8BE0(-lbl_8026A6F8->rangeXZ, lbl_8026A6F8->rangeXZ);

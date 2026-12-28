@@ -25,7 +25,7 @@ s32 fn_8011F278(void *arg0, void *arg1) {
 
     sub->name = args->name + 4;
     sub->value = *args->value;
-    sub->zero = *args->flag == 0.0f;
+    sub->zero = *args->flag == 1.0f;
     fn_800056D4(args->obj, 0x16);
     return 1;
 }

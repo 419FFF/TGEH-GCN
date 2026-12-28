@@ -90,7 +90,7 @@ void fn_80103B18(int unused, Scene_103B18 *scene)
         fn_8016FEC0(scene->items[i].node->frame);
         setVec(&scene->items[i].last, mtx.m[3][0], mtx.m[3][1], mtx.m[3][2]);
         if (i != 18) {
-            scene->items[i].speed = fn_80185B2C() * 0.008726646f + 0.008726646f;
+            scene->items[i].speed = fn_80185B2C() * 0.008726647f + 0.008726647f;
             scene->items[i].phase = fn_80185B2C();
             scene->items[i].size = fn_80185B2C() * 0.25f + 0.25f;
         } else {

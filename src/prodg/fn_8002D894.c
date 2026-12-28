@@ -126,10 +126,10 @@ void fn_8002D894(Obj2D894 *obj, State2D894 *state, Query2D894 *query)
         } else if (fn_8018566C(angle) > lbl_801BED70[0]) {
             state->x378 -= lbl_801BED6C[0];
         }
-        if (state->x378 < -1.55334306f) {
-            state->x378 = -1.55334306f;
-        } else if (state->x378 > 1.55334306f) {
-            state->x378 = 1.55334306f;
+        if (state->x378 < -1.5533432f) {
+            state->x378 = -1.5533432f;
+        } else if (state->x378 > 1.5533432f) {
+            state->x378 = 1.5533432f;
         }
         fn_80186948(mtx);
         fn_80186948(m2);

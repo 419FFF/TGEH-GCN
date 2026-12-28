@@ -34,8 +34,8 @@ float fn_80104B40(float x)
             lbl_8026AAC4 = lbl_8026AACC;
             lbl_8026C420 = 0;
             if (lbl_8026AAD0 <= 2) {
-                lbl_8026C42C = 0;
                 lbl_8026C424 = 0;
+                lbl_8026C42C = 0;
                 lbl_8026C428 = lbl_801CE958[lbl_8026AAD0];
             }
         }

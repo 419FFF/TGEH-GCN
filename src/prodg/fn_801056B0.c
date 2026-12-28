@@ -108,11 +108,11 @@ void fn_801056B0(NkObj *obj, int active)
     if (lbl_80224D50.yaw != angle) {
         lbl_80224D50.done = 0;
     }
-    if (lbl_80224D50.yaw > 1.22173f) {
-        lbl_80224D50.yaw = 1.22173f;
+    if (lbl_80224D50.yaw > 1.2217306f) {
+        lbl_80224D50.yaw = 1.2217306f;
     }
-    if (lbl_80224D50.yaw < -1.22173f) {
-        lbl_80224D50.yaw = -1.22173f;
+    if (lbl_80224D50.yaw < -1.2217306f) {
+        lbl_80224D50.yaw = -1.2217306f;
     }
     {
         NkVec *q = &rot;
@@ -149,11 +149,11 @@ void fn_801056B0(NkObj *obj, int active)
     if (lbl_80224D50.pitch != angle) {
         lbl_80224D50.done = 0;
     }
-    if (lbl_80224D50.pitch > 1.22173f) {
-        lbl_80224D50.pitch = 1.22173f;
+    if (lbl_80224D50.pitch > 1.2217306f) {
+        lbl_80224D50.pitch = 1.2217306f;
     }
-    if (lbl_80224D50.pitch < -1.22173f) {
-        lbl_80224D50.pitch = -1.22173f;
+    if (lbl_80224D50.pitch < -1.2217306f) {
+        lbl_80224D50.pitch = -1.2217306f;
     }
     {
         NkVec *q = &rot;

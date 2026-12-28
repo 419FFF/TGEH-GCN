@@ -43,7 +43,7 @@ void fn_800D16A0(int index) {
         if (frame < (float)range->start || frame > (float)range->end)
             fn_800B39CC(lbl_8021651C.items[index].obj + 0x64, 2, range->start, range->end, range->speed, 0.2f);
     } else {
-        range = fn_800AE1D0(lbl_8021651C.items[index].obj, "AnimationFramesWalk", 0);
+        range = fn_800AE1D0(lbl_8021651C.items[index].obj, "AnimationFramesRun", 0);
         if (frame < (float)range->start || frame > (float)range->end)
             fn_800B39CC(lbl_8021651C.items[index].obj + 0x64, 2, range->start, range->end, range->speed, 0.2f);
         fn_800B3AFC(lbl_8021651C.items[index].obj + 0x64, lbl_8021651C.items[index].speed * 0.01f);

@@ -13,7 +13,7 @@ void fn_800E53FC(void)
         if (lbl_80218E2C.alpha > 1.0f)
             lbl_80218E2C.alpha = 1.0f;
     } else {
-        lbl_80218E2C.alpha -= 0.05f;
+        lbl_80218E2C.alpha -= 0.25f;
         if (lbl_80218E2C.alpha < 0.0f)
             lbl_80218E2C.alpha = 0.0f;
     }

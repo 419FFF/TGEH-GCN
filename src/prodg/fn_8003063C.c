@@ -133,7 +133,7 @@ void fn_8003063C(Obj3063C *obj, State3063C *self) {
         oldY = self->mtx[13];
         fn_80133F68(&query, 0, sizeof(query));
         query.type = 0x79;
-        query.unk124 = 0.767945f;
+        query.unk124 = 0.76794493f;
         query.callback = fn_80023F64;
         query.context = lbl_801F1094;
         query.value = 30.0f;

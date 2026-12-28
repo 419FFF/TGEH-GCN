@@ -7,8 +7,8 @@ extern int lbl_8026C250;
 extern int lbl_8026C254;
 extern int lbl_8026C258;
 extern int lbl_8026C25C;
-extern int lbl_8026C264;
 extern int lbl_8026A850;
+extern int lbl_8026C264;
 extern int lbl_8026C280;
 extern int lbl_8026C284;
 extern int lbl_8026C2A0[2];
@@ -27,7 +27,7 @@ void fn_800C6338(void)
     lbl_8026C284 = -1;
     lbl_8026C244 = fn_80169720(0x3144, 1, 1);
     fn_80133F68(lbl_8026C2A0, 0, 8);
-    lbl_8026C264 = 0;
     lbl_8026A850 = 0;
+    lbl_8026C264 = 0;
     lbl_8026C248 = lbl_801C8BB8;
 }

@@ -80,7 +80,7 @@ void fn_800D3D50(Obj_800D3D50 *obj)
             fn_800B31A8(obj->unk24, 2, 0, 0xFFFF, 24.0f, 0.0f);
             lbl_80216D2C.total = 5.0f / obj->speed * 25.0f;
             lbl_80216D2C.end = lbl_80216D2C.total - lbl_801E1C8C[lbl_80216D2C.index];
-            lbl_80216D2C.warn = lbl_80216D2C.end - 8.33333f;
+            lbl_80216D2C.warn = lbl_80216D2C.end - 8.333334f;
         }
         break;
     case 4:

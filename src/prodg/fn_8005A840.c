@@ -8,8 +8,8 @@ extern int lbl_8026B96C;
 extern Target *lbl_8026B970;
 extern float lbl_8026B978;
 extern float lbl_8026B97C;
-extern float lbl_8026B980;
 extern float lbl_8026B984;
+extern float lbl_8026B980;
 extern int lbl_8026B98C;
 extern int lbl_8026B998;
 extern int lbl_8026C218;
@@ -32,8 +32,8 @@ static inline void setTarget(Target *target) {
 }
 
 void fn_8005A840(void) {
-    lbl_8026B984 = 1.0f;
     lbl_8026B980 = 1.0f;
+    lbl_8026B984 = 1.0f;
     lbl_8026B978 = 2.4f;
     lbl_8026B97C = 3.3f;
     fn_800628A4(lbl_8026C218, 2.4f, 3.3f);

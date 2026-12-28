@@ -40,8 +40,8 @@ extern void *lbl_8020EC80[];
 extern int lbl_8023EBB0[];
 extern int lbl_8026C138;
 extern int lbl_8026C228;
-extern int lbl_8026BEBC;
 extern int lbl_8026C12C;
+extern int lbl_8026BEBC;
 extern int lbl_8026AB1C;
 extern void *lbl_8026C118;
 extern void *lbl_8026C11C;
@@ -49,8 +49,8 @@ extern void *lbl_8026C120;
 extern Node *lbl_8026C13C;
 extern Node *lbl_8026C140;
 extern Node *lbl_8026C144;
-extern int lbl_8026BF2C;
 extern int lbl_8026A738;
+extern int lbl_8026BF2C;
 extern unsigned int lbl_8026BF38;
 extern int lbl_8026C124;
 extern int lbl_8026C128;
@@ -84,7 +84,7 @@ void fn_800C4E90(void)
     lbl_8023EBB0[6] = 1;
     lbl_8026C138 = old;
 
-    lbl_8026C12C = lbl_8026BEBC = fn_8012AF88(0x800);
+    lbl_8026BEBC = lbl_8026C12C = fn_8012AF88(0x800);
 
     lbl_8026AB1C = lbl_8026C228 - 3;
     fn_80132F1C(name, lbl_801C87F4, lbl_8026AB1C);
@@ -92,7 +92,7 @@ void fn_800C4E90(void)
     lbl_8026AB1C = -1;
 
     lbl_8026C118 = fn_8015FE28(lbl_801C8818);
-    fn_800628A4(lbl_8026C118, 1.94447f, 2.59198f);
+    fn_800628A4(lbl_8026C118, 1.944472f, 2.591981f);
     fn_8016F350(lbl_8020AE00[0]->unk2C, lbl_8026C118, 8);
     lbl_8026C120 = lbl_8020AE00[1]->unk2C;
     lbl_8026C11C = fn_80170404(lbl_8020AE00[0]->unk2C, lbl_801C8828, 0x18);
@@ -108,8 +108,8 @@ void fn_800C4E90(void)
     lbl_8026C13C = lbl_8020AE00[0];
     lbl_8026C140 = lbl_8020AE00[1];
     lbl_8026C144 = lbl_8020AE00[2];
-    lbl_8026BF2C = 0;
     lbl_8026A738 = 0;
+    lbl_8026BF2C = 0;
 
     for (i = 0; i < lbl_8026BF38; i++) {
         fn_80169C38(lbl_8020EC80[i]);
@@ -118,10 +118,10 @@ void fn_800C4E90(void)
     SetVec4(&mtx[0], -0.960294f, 0.0f, 0.278991f, 0.0f);
     SetVec4(&mtx[1], -0.013329f, 0.998858f, -0.045878f, 0.0f);
     SetVec4(&mtx[2], -0.278673f, -0.047775f, -0.959197f, 0.0f);
-    SetVec4(&mtx[3], 399.375f, 124.086f, 1275.23f, 1.0f);
+    SetVec4(&mtx[3], 399.37512f, 124.085846f, 1275.2297f, 1.0f);
     lbl_8026BF38 = 0;
 
-    fn_8015FEF8(lbl_8026C118, 1.94444f, 2.59194f);
+    fn_8015FEF8(lbl_8026C118, 1.944444f, 2.591944f);
     fn_8016FB30(lbl_8026C118, mtx, 0);
     fn_8016FEC0(lbl_8026C118);
     lbl_8026C124 = 0;

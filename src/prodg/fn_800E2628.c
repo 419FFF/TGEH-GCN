@@ -90,7 +90,7 @@ void fn_800E2628(int haggler)
     view.t[1] = cam.t[1];
     view.t[2] = cam.t[2];
     {
-        HagVec polar = { 300.0f, 1.13446403f, angle / 57.29578f };
+        HagVec polar = { 300.0f, 1.13446403f, angle / 57.295776f };
 
         fn_800041A4(&view, &lbl_801F1DD4, &polar);
     }

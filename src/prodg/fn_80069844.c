@@ -68,7 +68,7 @@ void fn_80069844(f32 *p, f32 *v, s32 *hit)
         fn_80186174(&dir);
         if (dir.y > 0.0f)
             fn_801863D0(&dir, -1.0f);
-        r = Slope69844(p, 0.52359885f, 0.78539824f);
+        r = Slope69844(p, 0.5235988f, 0.78539824f);
         *hit = flags;
         if (r == 0.0f)
             *hit = 1;

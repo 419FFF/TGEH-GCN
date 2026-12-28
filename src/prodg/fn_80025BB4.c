@@ -51,7 +51,7 @@ extern void fn_80025750(void *);
 
 extern s32 lbl_8026A3B0, lbl_8026A3B4, lbl_8026A3B8, lbl_8026A3C0;
 extern f32 lbl_8026B8F0, lbl_8026BAE4, lbl_8026B9A8, lbl_8026B9AC;
-extern s32 lbl_8026BEDC, lbl_8026B8EC, lbl_8026BEB4, lbl_8026BEEC, lbl_8026B908, lbl_8026C228;
+extern s32 lbl_8026BEDC, lbl_8026BEB4, lbl_8026B8EC, lbl_8026BEEC, lbl_8026B908, lbl_8026C228;
 extern u8 lbl_801F1A04[];
 extern char lbl_801BE228[], lbl_801BE238[], lbl_801BE19C[], lbl_801BE25C[], lbl_801BDED8[];
 extern char lbl_801BE26C[], lbl_801BE28C[], lbl_801BE2AC[], lbl_801BE2C8[], lbl_801BE2E8[], lbl_801BE308[];
@@ -78,8 +78,8 @@ void fn_80025BB4(u8 *arg0)
     }
 
     lbl_8026A3C0 = 0;
-    lbl_8026B8F0 = fn_80185758(0.767945f);
-    lbl_8026BAE4 = 0.767945f;
+    lbl_8026B8F0 = fn_80185758(0.76794493f);
+    lbl_8026BAE4 = 0.76794493f;
     fn_80133F68(lbl_801F1A04, 0, 0x28);
     fn_801693D0(lbl_8026BEDC);
     *(void **)(arg0 + 0x100) = fn_80169720(0x468, 1, 1);
@@ -128,8 +128,8 @@ void fn_80025BB4(u8 *arg0)
     lbl_8026B9AC = 0.0f;
     anim = fn_800AE1D0(arg0, lbl_801BE19C, 0);
     fn_800B39CC(arg0 + 0x64, 1, anim[0], anim[1], *(f32 *)&anim[2], 0.0f);
-    lbl_8026B8EC = 0;
     lbl_8026BEB4 = 0;
+    lbl_8026B8EC = 0;
     anim = fn_800AE1D0(arg0, lbl_801BE25C, 0);
     if (anim != 0) {
         *(f32 *)(state + 0x210) = *(f32 *)anim;

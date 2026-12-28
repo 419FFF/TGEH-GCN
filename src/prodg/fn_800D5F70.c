@@ -79,7 +79,7 @@ void fn_800D5F70(char param_1, float param_2)
         }
     }
     if (s != 0) {
-        float ang = ((float)param_1 * 90.0f / 15.0f - 45.0f) / 57.29578f;
+        float ang = ((float)param_1 * 90.0f / 15.0f - 45.0f) / 57.295776f;
         float *damage;
 
         ang += param_2;

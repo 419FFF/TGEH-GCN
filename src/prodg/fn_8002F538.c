@@ -232,7 +232,7 @@ void fn_8002F538(ActorF538 *actor, ShotF538 *shot)
     copy(shot->mtx.m, mtx);
     if (query.flags & 0x20) {
         if (move->mode == 2) {
-            saved[13] += lbl_8026A710 * -980.0f;
+            saved[13] += lbl_8026A710 * -(-50.0f);
         }
         copy(shot->mtx.m, saved);
         shot->unk378 = old378;
@@ -240,15 +240,15 @@ void fn_8002F538(ActorF538 *actor, ShotF538 *shot)
         shot->vel.z = 0.0f;
         shot->vel.y = 0.0f;
         shot->vel.x = 0.0f;
-        scaleY(&shot->move, -0.5f);
+        scaleY(&shot->move, -(-0.5f));
         shot->unk1B4 = 0;
-        fn_80186448(&shot->push, (u8 *)shot + 0x24, -1.0f);
+        fn_80186448(&shot->push, (u8 *)shot + 0x24, -10.0f);
     } else {
         set3(&shot->push, 0.0f, 0.0f, 0.0f);
         shot->unk1B4 = 1;
     }
-    if (fn_80186070(query.normal) > 1.0f) {
-        scaleY(&shot->move, 0.5f);
+    if (fn_80186070(query.normal) > 5.0f) {
+        scaleY(&shot->move, (-(-0.8f)));
     }
     if ((query.flags & 0x40) && fn_80186070(query.normal) > 0.0f) {
         fn_8002D894(actor, shot, &query);

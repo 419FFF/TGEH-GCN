@@ -27,8 +27,8 @@ typedef struct {
 } Player8003E448;
 
 extern World8003E448 *lbl_8026BF2C;
-extern int lbl_8026B920;
 extern int lbl_8026B914;
+extern int lbl_8026B920;
 extern Obj8003E448 *lbl_801F1D38[20];
 extern int lbl_8026B918;
 extern int lbl_8026C228;
@@ -48,8 +48,8 @@ void fn_8003E448(void)
     int *point;
     Vec8003E448 *pos;
 
-    lbl_8026B920 = 0;
     lbl_8026B914 = 0;
+    lbl_8026B920 = 0;
     for (i = 0; i < lbl_8026BF2C->level->count; i++) {
         if (fn_801763C4(lbl_8026BF2C->level->objs[i].name, "deathfall", 9) == 0) {
             lbl_801F1D38[lbl_8026B920++] = &lbl_8026BF2C->level->objs[i];

@@ -13,8 +13,8 @@ void fn_801034D0(s32 arg0, s32 arg1) {
 
     lbl_8026AAE8 = arg1;
     lbl_8026AAEC = arg0;
-    lbl_8026AAE4 = 0.0f;
-    fn_80132F1C(name, "xxxxxxxxxxxx%d", arg0);
+    lbl_8026AAE4 = 600.0f;
+    fn_80132F1C(name, "movingapple%01d", arg0);
     fn_80170440(*(s32 *)((char *)fn_800AE5E0(name) + 0x2C), 1);
     lbl_8026AAF0 = 1;
 }

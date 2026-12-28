@@ -22,7 +22,7 @@ static inline void release_800D8DD0(u8 *p)
 
 void fn_800D8DD0(void)
 {
-    u8 *obj = fn_800ADFD8("camera");
+    u8 *obj = fn_800ADFD8("bronco");
     s32 *data = *(s32 **)(obj + 0x100);
 
     if (lbl_8026C368 != 0) {

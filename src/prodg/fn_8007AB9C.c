@@ -23,7 +23,7 @@ void fn_8007AB9C(int arg0)
     if (arg0 == -2 || arg0 == -3)
         return;
     if (arg0 == -1) {
-        lbl_8026BBD4 = lbl_8026BBD8 = lbl_80213140.flags & 1;
+        lbl_8026BBD8 = lbl_8026BBD4 = lbl_80213140.flags & 1;
     } else if (arg0 & 0xC0) {
         lbl_8026A54C = 1;
         lbl_8026BBD8 ^= 1;

@@ -22,7 +22,7 @@ void fn_800E242C(void) {
         s = &lbl_802182BC;
         for (i = 0; i < 8; i++) {
             if (s->e[i].on != 0) {
-                f32 f = s->e[i].v + 1.0f;
+                f32 f = s->e[i].v + 0.5f;
                 fn_80165710(f, f, f, f);
                 fn_80165704(s->e[i].x, s->e[i].y);
                 fn_801667B4(lbl_801CB81C, s->e[i].str);

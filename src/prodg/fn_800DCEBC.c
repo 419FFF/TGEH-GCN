@@ -96,7 +96,7 @@ void fn_800DCEBC(void) {
             lbl_80217090.leanX = fn_80185710(t * 25.132742f) * 0.02f * (1.0f - t) + lbl_80217090.baseX;
             lbl_80217090.leanY = lbl_80217090.baseY - (1.0f - fn_80185758(angle)) * 0.1f;
             lbl_80217090.currentY = lbl_80217090.wobble * fn_80185710(angle) * 0.3f;
-            lbl_80217090.currentX = lbl_80217090.wobble * 2.0f * 3.14159f * t;
+            lbl_80217090.currentX = lbl_80217090.wobble * 2.0f * 3.1415927f * t;
             lbl_80217090.currentZ = lbl_80217090.wobble * fn_80185710(angle) * 0.3f;
         } else {
             lbl_80217090.rightEar = lbl_80217090.leftEar = 1.0f;

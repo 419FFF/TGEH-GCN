@@ -5,8 +5,8 @@ struct Entry8010B7E0 {
     float unk20;
     float unk24;
 };
-extern int lbl_8026AB28;
 extern int lbl_8026AB2C;
+extern int lbl_8026AB28;
 extern struct Entry8010B7E0 *lbl_8026AB30;
 extern float lbl_8026AB34;
 extern const char lbl_801CF2F0[];
@@ -23,9 +23,9 @@ extern void fn_8012C418(const char *);
 extern void fn_8010B718(void);
 
 void fn_8010B7E0(void *p) {
-    lbl_8026AB28 = 0;
-    lbl_8026AB34 = lbl_801CF320[0];
     lbl_8026AB2C = 0;
+    lbl_8026AB34 = lbl_801CF320[0];
+    lbl_8026AB28 = 0;
     if (fn_80183D48(p)) {
         void *a = fn_80164C20(0, lbl_801CF314, 0, 0);
         fn_80164E1C(a, lbl_801CF314, fn_8010B718);

@@ -22,8 +22,8 @@ extern void fn_8016EFA4(int, void *);
 extern void fn_80183C18(const char *);
 extern int lbl_8026C598;
 extern int lbl_8026C59C[2];
-extern int lbl_8026C5A4;
 extern int lbl_8026C5A8;
+extern int lbl_8026C5A4;
 extern char *lbl_80225F64[];
 extern char *lbl_80225F68[];
 extern char *lbl_80225F6C[];
@@ -82,6 +82,6 @@ void fn_80117020(void)
         }
     }
     fn_80183C18("");
-    lbl_8026C5A4 = 0;
     lbl_8026C5A8 = 0;
+    lbl_8026C5A4 = 0;
 }

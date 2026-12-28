@@ -26,9 +26,9 @@ void fn_8010DC68(void) {
     f32 v[4];
     f32 angle;
 
-    angle = lbl_8026C4CC * 6.2831855f * 0.5f;
+    angle = lbl_8026C4CC * 6.28318f * 0.5f;
     if (lbl_8026C4C8 == 2) {
-        angle += 3.1415927f;
+        angle += 3.14159f;
     }
     fn_80186980(world.m);
     fn_801878C8(world.m, angle, 0.0f, 0.0f);
@@ -41,7 +41,7 @@ void fn_8010DC68(void) {
     fn_80185D18(local.pos, v);
     v[1] = lbl_8026AB64;
     v[2] = 0.0f;
-    angle = 1.5707964f;
+    angle = 1.570795f;
     fn_80186980(tilt.m);
     fn_801878C8(tilt.m, angle, 0.0f, 0.0f);
     fn_80185DC8(local.pos, v);

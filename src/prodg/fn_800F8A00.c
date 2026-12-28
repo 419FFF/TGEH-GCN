@@ -74,7 +74,7 @@ void fn_800F8A00(void) {
             f = 0.0f;
             fn_80128CEC(fn_80129604(lbl_8026C3D8->unk1C, lbl_801CD3FC), 0);
         }
-        angle = (f / g->unk18) * 0.174533f;
+        angle = (f / g->unk18) * 0.17453294f;
         fn_80186980(r);
         fn_801878C8(r, 0.0f, 0.0f, angle);
         setVecF8A00(&v, 0.0f, 2000.0f, 0.0f);

@@ -13,8 +13,8 @@ int fn_8005C6BC(void)
     extern Input *lbl_8026BEAC;
     extern int lbl_8026A428;
     extern int lbl_8026A424;
-    extern float lbl_8026B9D4;
     extern float lbl_8026B9D8;
+    extern float lbl_8026B9D4;
     extern float lbl_8026B9BC;
     extern float lbl_8026A710;
     extern Player *lbl_8026BE9C;
@@ -47,15 +47,15 @@ int fn_8005C6BC(void)
     b = lbl_8026BEAC->axes[lbl_8026C15C].value;
     if (fn_80185FA8(lbl_801F2004, lbl_801F2034) > 1.0f) {
         lbl_8026A428 = 0;
-        lbl_8026B9D8 = 0.0f;
         lbl_8026B9D4 = 0.0f;
+        lbl_8026B9D8 = 0.0f;
     } else {
         lbl_8026A428 = 1;
     }
     if (fn_8018566C(a) > 0.1f || fn_8018566C(b) > 0.1f) {
         lbl_8026A428 = 0;
-        lbl_8026B9D8 = 0.0f;
         lbl_8026B9D4 = 0.0f;
+        lbl_8026B9D8 = 0.0f;
     }
     if (lbl_8026B9D4 != -1.0f)
         lbl_8026B9D4 += lbl_8026A710;

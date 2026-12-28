@@ -22,9 +22,9 @@ void fn_8008082C(void) {
     fn_8015CA40("DigDust", fn_80080320);
     fn_8015CA70("DigDust", fn_800801A0);
     fn_8015CAA0("DigDust", fn_80080248);
-    fn_8015C664("Splash", fn_80080340);
-    fn_8015CA10("Splash", fn_800805A0);
-    fn_8015CA40("Splash", fn_8008080C);
-    fn_8015CA70("Splash", fn_800805D8);
-    fn_8015CAA0("Splash", fn_8008074C);
+    fn_8015C664("DigDirt", fn_80080340);
+    fn_8015CA10("DigDirt", fn_800805A0);
+    fn_8015CA40("DigDirt", fn_8008080C);
+    fn_8015CA70("DigDirt", fn_800805D8);
+    fn_8015CAA0("DigDirt", fn_8008074C);
 }

@@ -58,9 +58,9 @@ void fn_80023B28(Obj_80023B28 *obj) {
         fn_800930C0(obj->unk2C, 1, 1.0f);
         *(Block_80023B28 *)obj->work = lbl_801F0714.block;
         if (lbl_801F0714.loop) {
-            fn_800B39CC(anim, 2, lbl_801F0714.from, lbl_801F0714.to, lbl_801F0714.speed, 0.2f);
+            fn_800B39CC(anim, 2, lbl_801F0714.from, lbl_801F0714.to, lbl_801F0714.speed, 0.0f);
         } else {
-            fn_800B39CC(anim, 1, lbl_801F0714.from, lbl_801F0714.to, lbl_801F0714.speed, 0.2f);
+            fn_800B39CC(anim, 1, lbl_801F0714.from, lbl_801F0714.to, lbl_801F0714.speed, 0.0f);
         }
         fn_800B3A9C(anim, lbl_801F0714.frame);
         lbl_8026BEB4 = 0;

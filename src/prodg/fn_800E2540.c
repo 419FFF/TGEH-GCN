@@ -28,14 +28,14 @@ void fn_800E2540(int id) {
             fn_800E145C(id, 0x32);
             fn_800AEEA8(lbl_802182BC.current);
             lbl_802182BC.time = 0.0f;
-            fn_800E0E8C(lbl_802182BC.current, "stop");
+            fn_800E0E8C(lbl_802182BC.current, "hit1");
         } else {
             for (i = 0; i < 25; i++) {
                 if (lbl_802182BC.entries[i].on != 0 && id == lbl_802182BC.entries[i].id) {
                     fn_800E145C(id, lbl_802182BC.entries[i].fade);
                     fn_800AEEA8(lbl_802182BC.entries[i].id);
                     lbl_802182BC.entries[i].on = 0;
-                    fn_800E0E8C(lbl_802182BC.entries[i].id, "stop");
+                    fn_800E0E8C(lbl_802182BC.entries[i].id, "hit1");
                 }
             }
         }

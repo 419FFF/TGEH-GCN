@@ -22,7 +22,7 @@ void fn_801782D4(Lfo_801782D4 *lfo) {
 
     switch (lfo->wave & 3) {
     case 0:
-        v = fn_8018566C(fn_80185710((s8)lfo->phase * 2.0f * 3.14159265f * 0.015625f) * 256.0f);
+        v = fn_8018566C(fn_80185710((s8)lfo->phase * 2.0f * 3.141592f * 0.015625f) * 256.0f);
         break;
     case 1:
         ramp <<= 3;

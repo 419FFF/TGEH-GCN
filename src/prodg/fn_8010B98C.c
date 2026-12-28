@@ -51,47 +51,47 @@ void fn_8010B98C(char *name) {
         fn_80129CC0();
     }
     fn_80068120(1);
-    if (!fn_80176368(name, "pf1")) {
+    if (!fn_80176368(name, "ge1")) {
         lbl_80213140.flags |= 0x8;
-    } else if (!fn_80176368(name, "pf2")) {
+    } else if (!fn_80176368(name, "ge2")) {
         lbl_80213140.flags |= 0x10;
-    } else if (!fn_80176368(name, "pf3")) {
+    } else if (!fn_80176368(name, "gi1")) {
         lbl_80213140.flags |= 0x20;
-    } else if (!fn_80176368(name, "pf4a")) {
+    } else if (!fn_80176368(name, "l1be")) {
         lbl_80213140.flags |= 0x40;
-    } else if (!fn_80176368(name, "pf4b")) {
+    } else if (!fn_80176368(name, "l1bi")) {
         lbl_80213140.flags |= 0x80;
-    } else if (!fn_80176368(name, "pf5a")) {
+    } else if (!fn_80176368(name, "l2be")) {
         lbl_80213140.flags |= 0x100;
-    } else if (!fn_80176368(name, "pf5b")) {
+    } else if (!fn_80176368(name, "l2bi")) {
         lbl_80213140.flags |= 0x200;
-    } else if (!fn_80176368(name, "pf6abc")) {
+    } else if (!fn_80176368(name, "l3swbe")) {
         lbl_80213140.flags |= 0x400;
-    } else if (!fn_80176368(name, "pf7abc")) {
+    } else if (!fn_80176368(name, "l3swbi")) {
         lbl_80213140.flags |= 0x800;
-    } else if (!fn_80176368(name, "pf8")) {
+    } else if (!fn_80176368(name, "l3wbe")) {
         lbl_80213140.flags |= 0x1000;
-    } else if (!fn_80176368(name, "pf9")) {
+    } else if (!fn_80176368(name, "l3wbi")) {
         lbl_80213140.flags |= 0x2000;
-    } else if (!fn_80176368(name, "pf10")) {
+    } else if (!fn_80176368(name, "l4be")) {
         lbl_80213140.flags |= 0x4000;
-    } else if (!fn_80176368(name, "pf11")) {
+    } else if (!fn_80176368(name, "l4bi")) {
         lbl_80213140.flags |= 0x8000;
-    } else if (!fn_80176368(name, "pf12")) {
+    } else if (!fn_80176368(name, "l5be")) {
         lbl_80213140.flags |= 0x10000;
-    } else if (!fn_80176368(name, "pf13")) {
+    } else if (!fn_80176368(name, "l5bi")) {
         lbl_80213140.flags |= 0x20000;
-    } else if (!fn_80176368(name, "pf14")) {
+    } else if (!fn_80176368(name, "patbl0")) {
         lbl_80213140.flags |= 0x40000;
-    } else if (!fn_80176368(name, "pf15")) {
+    } else if (!fn_80176368(name, "patbl1")) {
         lbl_80213140.flags |= 0x80000;
-    } else if (!fn_80176368(name, "pf16")) {
+    } else if (!fn_80176368(name, "patbl2")) {
         lbl_80213140.flags |= 0x100000;
-    } else if (!fn_80176368(name, "pf17")) {
+    } else if (!fn_80176368(name, "patbl3")) {
         lbl_80213140.flags |= 0x200000;
-    } else if (!fn_80176368(name, "pf18")) {
+    } else if (!fn_80176368(name, "patbl4")) {
         lbl_80213140.flags |= 0x400000;
-    } else if (!fn_80176368(name, "pf19")) {
+    } else if (!fn_80176368(name, "patbl5")) {
         lbl_80213140.flags |= 0x800000;
     }
     fn_80183C18(lbl_801CF32C);

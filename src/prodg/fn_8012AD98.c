@@ -13,10 +13,10 @@ void fn_8012AD98(void) {
         lbl_8026AC7A = 2;
         lbl_8026AC7B = 3;
     } else if (mode == 5) {
-        lbl_8026AC7B = -1;
         lbl_8026AC78 = -1;
         lbl_8026AC79 = -1;
         lbl_8026AC7A = -1;
+        lbl_8026AC7B = -1;
     } else {
         lbl_8026AC78 = 10;
         lbl_8026AC79 = 11;

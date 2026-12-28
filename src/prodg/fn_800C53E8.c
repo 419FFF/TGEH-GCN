@@ -15,7 +15,7 @@ void fn_800C53E8(const char *name)
         fn_80134090(path, "_eng");
         break;
     case 1:
-        fn_80134090(path, "_fre");
+        fn_80134090(path, "_fra");
         break;
     case 2:
         fn_80134090(path, "_ger");
@@ -27,6 +27,6 @@ void fn_800C53E8(const char *name)
         fn_80134090(path, "_ita");
         break;
     }
-    fn_80134090(path, ".txt");
+    fn_80134090(path, ".loc");
     fn_80168914(path);
 }

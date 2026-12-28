@@ -30,8 +30,8 @@ typedef struct Data28D84 {
     float speed;
 } Data28D84;
 extern int lbl_8026BEA8;
-extern int lbl_8026BEC0;
 extern int lbl_8026BEC4;
+extern int lbl_8026BEC0;
 extern void *fn_800AE1D0(void *, const char *, int);
 extern void fn_80028B74(void *, Data28D84 *, float);
 
@@ -65,6 +65,6 @@ void fn_80028D84(void *obj, Data28D84 *data)
     if (value != 0) {
         data->floorFrame = *value;
     }
-    lbl_8026BEC4 = 0;
     lbl_8026BEC0 = 0;
+    lbl_8026BEC4 = 0;
 }

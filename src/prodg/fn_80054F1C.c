@@ -74,7 +74,7 @@ int fn_80054F1C(S80054F1C *s, V80054F1C *p)
     switch (flags) {
     case 0:
         f = fn_80054918(&s->n, &v1);
-        if (f <= 3.1415927f || (f < 4.712389f && s->flag)) {
+        if (f <= 3.1415927f || (f < 4.7123895f && s->flag)) {
             s->p50.x = v1.x;
             s->p50.y = v1.y;
             left80054F1C(&s->p58, &s->p50);
@@ -103,7 +103,7 @@ int fn_80054F1C(S80054F1C *s, V80054F1C *p)
         v3.x = -s->n.x;
         v3.y = -s->n.y;
         f = fn_80054918(&v1, &v3);
-        if (f <= 3.1415927f || (f < 4.712389f && s->flag)) {
+        if (f <= 3.1415927f || (f < 4.7123895f && s->flag)) {
             s->p50.x = v1.x;
             s->p50.y = v1.y;
             right80054F1C(&s->p58, &s->p50);
@@ -141,7 +141,7 @@ int fn_80054F1C(S80054F1C *s, V80054F1C *p)
         v3.x = c * s->d.x - sn * s->n.x;
         v3.y = c * s->d.y - sn * s->n.y;
         f = fn_80054918(&v1, &v3);
-        if (f <= 3.1415927f || (f < 4.712389f && s->flag)) {
+        if (f <= 3.1415927f || (f < 4.7123895f && s->flag)) {
             s->p50.x = v1.x;
             s->p50.y = v1.y;
             right80054F1C(&s->p58, &s->p50);

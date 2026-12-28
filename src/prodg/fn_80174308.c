@@ -24,6 +24,6 @@ void fn_80174308(void) {
     for (i = 0; i < lbl_8026CBAC; i++) {
         fn_80172994(lbl_8023E3D0[i]);
     }
-    lbl_8026CBB0 = 0;
     lbl_8026CBAC = 0;
+    lbl_8026CBB0 = 0;
 }

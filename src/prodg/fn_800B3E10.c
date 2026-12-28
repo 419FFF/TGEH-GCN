@@ -12,11 +12,11 @@ void fn_800B3E10(Obj_800B3E10 *obj) {
     Mtx_800B3E10 scale;
     Mtx_800B3E10 rot;
     float s;
-    s = fn_800A56C4(obj->phase * 3.1415927f * 2.0f);
+    s = fn_800A56C4(obj->phase * 3.14159f * 2.0f);
     fn_80186980(&scale);
     scale.m[0][0] = (s * 0.05f + 0.95f) * 1.5f;
     scale.m[2][2] = scale.m[1][1] = lbl_80214B20[0];
     fn_80186980(&rot);
-    fn_801878C8(&rot, 0.0f, 0.0f, s * 0.25f + 3.1415927f);
+    fn_801878C8(&rot, 0.0f, 0.0f, s * 0.25f + 3.14159f);
     fn_80186A68(obj->mtx, &rot, &scale);
 }

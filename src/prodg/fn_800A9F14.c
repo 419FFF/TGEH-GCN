@@ -21,8 +21,8 @@ extern unsigned int lbl_8026C228;
 extern char lbl_801C641C[];
 extern char lbl_801C6434[];
 extern HeapA *lbl_8026AF68;
-extern HeapA *lbl_8026BEE0;
 extern HeapA *lbl_8026BEDC;
+extern HeapA *lbl_8026BEE0;
 extern int lbl_8026BED4;
 extern int lbl_8026CB74;
 extern char lbl_801C6438[];
@@ -32,8 +32,8 @@ extern int lbl_8026BEE8;
 extern int lbl_8026BEC8;
 extern float lbl_801C6558[];
 extern float lbl_801C655C[];
-extern float lbl_8026BE98;
 extern float lbl_8026BE94;
+extern float lbl_8026BE98;
 extern int lbl_8026BE90;
 extern int lbl_8026BF10;
 extern int lbl_8026BEB0;
@@ -81,8 +81,8 @@ extern int lbl_8026BF00;
 extern int lbl_8026BEFC;
 extern char lbl_801C6524[];
 extern char lbl_801C6530[];
-extern float lbl_8026BED0;
 extern float lbl_8026BECC;
+extern float lbl_8026BED0;
 extern int lbl_8026A824;
 extern float lbl_8026BF1C;
 extern void *lbl_8026BF20;
@@ -215,7 +215,7 @@ void fn_800A9F14(int arg)
     fn_80132F1C(path, lbl_801C641C, lbl_8026C228 - 3);
     fn_80183ABC(path, lbl_801C6434);
     fn_8012C77C();
-    lbl_8026BEDC = lbl_8026BEE0 = lbl_8026AF68;
+    lbl_8026BEE0 = lbl_8026BEDC = lbl_8026AF68;
     fn_80169334(1);
     fn_8012CEFC();
     lbl_8026BED4 = fn_80042F34();
@@ -225,7 +225,7 @@ void fn_800A9F14(int arg)
     fn_801777B0(lbl_8026BEF8);
     fn_801777F4(lbl_8026BEF8);
     fn_80177838(lbl_801C6558[0]);
-    lbl_8026BE94 = lbl_8026BE98 = lbl_801C6558[0];
+    lbl_8026BE98 = lbl_8026BE94 = lbl_801C6558[0];
     lbl_8026BE90 = 0;
     lbl_8026BF10 = 0;
     lbl_8026BEB0 = 0;
@@ -399,7 +399,7 @@ void fn_800A9F14(int arg)
     fn_80169D98(lbl_801C6530, 0x486);
     fn_80169E94();
     lbl_8026BEC8 = 1;
-    lbl_8026BECC = lbl_8026BED0 = lbl_801C6558[0];
+    lbl_8026BED0 = lbl_8026BECC = lbl_801C6558[0];
     if (lbl_8020ABBC[0] != 0) {
         fn_8010B98C(lbl_8020ABBC);
     }

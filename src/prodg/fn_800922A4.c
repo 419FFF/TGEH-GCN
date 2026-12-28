@@ -25,8 +25,8 @@ void fn_800922A4(void) {
     extern void fn_800A4FF8(void);
     extern void fn_800A8B34(void (*)(void));
     extern void fn_80097194(void), fn_8009C700(void), fn_8009175C(void);
-    extern int lbl_8026BE50;
     extern int lbl_8026BE54;
+    extern int lbl_8026BE50;
 
     fn_80092CA4(); fn_800A3E5C(); fn_80092C5C(); fn_8007DD2C(); fn_80088F5C();
     fn_8008747C(); fn_800896F0(); fn_8007E588(); fn_8007E8C8(); fn_8008F200();
@@ -49,8 +49,8 @@ void fn_800922A4(void) {
     fn_8007D1C0(); fn_8008B590(); fn_8008EB1C(); fn_8009DAA8(); fn_8009FB58();
     fn_8008092C(); fn_8008AAEC(); fn_8008F894(); fn_8009E130(); fn_8009F31C();
     fn_80086754(); fn_80081648(); fn_80099420(); fn_80099F4C();
-    lbl_8026BE50 = 0;
     lbl_8026BE54 = 0;
+    lbl_8026BE50 = 0;
     fn_800A8B34(fn_800A4FF8);
     fn_80097194();
     fn_8009C700();

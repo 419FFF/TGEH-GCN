@@ -9,7 +9,7 @@ void fn_8007175C(void) {
         fn_8016EDA8(lbl_8026BB2C);
         fn_8016EDA8(lbl_8026BB28);
     }
-    lbl_8026BB24 = 0;
     lbl_8026BB2C = 0;
     lbl_8026BB28 = 0;
+    lbl_8026BB24 = 0;
 }

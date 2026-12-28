@@ -1,8 +1,8 @@
 #include "common.h"
 
 typedef struct { char pad[0x2C]; void *unk2C; } Obj_B022C;
-extern int lbl_8026A750;
 extern int lbl_8026BF40;
+extern int lbl_8026A750;
 extern void *lbl_8026BF44[1];
 extern float lbl_8026BF48[1];
 extern int lbl_8026BF3C[1];
@@ -11,7 +11,7 @@ extern void *lbl_8026BF60;
 extern void *lbl_8026BF64;
 extern int lbl_8026BF50;
 extern int lbl_8026BF70;
-extern float lbl_8026BF80, lbl_8026BF68, lbl_8026BF6C, lbl_8026BF74, lbl_8026BF78, lbl_8026BF7C;
+extern float lbl_8026BF68, lbl_8026BF6C, lbl_8026BF74, lbl_8026BF78, lbl_8026BF7C, lbl_8026BF80;
 extern void fn_800B282C(int);
 extern void fn_8008BD68(int);
 extern int fn_80132F1C(char *, const char *, ...);
@@ -24,8 +24,8 @@ void fn_800B022C(void) {
     char name[64];
     unsigned int i;
 
-    lbl_8026A750 = 0;
     lbl_8026BF40 = 0;
+    lbl_8026A750 = 0;
     fn_800B282C(1);
     fn_8008BD68(lbl_8026BF40);
     for (i = 0; i < 1; i++) {
@@ -40,10 +40,10 @@ void fn_800B022C(void) {
     lbl_8026BF64 = fn_8015FC90(lbl_8026BF60, 0);
     lbl_8026BF50 = 0xAF;
     lbl_8026BF70 = 0;
-    lbl_8026BF80 = 0.0f;
     lbl_8026BF68 = 0.0f;
     lbl_8026BF6C = 0.0f;
     lbl_8026BF74 = 0.0f;
     lbl_8026BF78 = 0.0f;
     lbl_8026BF7C = 0.0f;
+    lbl_8026BF80 = 0.0f;
 }

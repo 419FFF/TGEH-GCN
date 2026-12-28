@@ -42,8 +42,8 @@ typedef struct {
 
 extern Vec3_384EC lbl_801F0C58;
 extern f32 lbl_8026BE94;
-extern s32 lbl_8026BEB0;
 extern s32 lbl_8026B8EC;
+extern s32 lbl_8026BEB0;
 char *fn_800AE6A4(void *, const char *);
 void fn_80023C8C(State_384EC *, Vec3_384EC *, Vec3_384EC *, s32, f32);
 void fn_800226E0(char *);
@@ -93,7 +93,7 @@ void fn_800384EC(char *obj, State_384EC *self)
     self->state = 0x4B;
     fn_800B33BC(self->unk290);
     fn_800B31A8(self->unk28C, 1, 0, 0xFFFF, 24.0f, 0.0f);
-    lbl_8026BEB0 = 1;
     lbl_8026B8EC = 1;
+    lbl_8026BEB0 = 1;
     fn_8002456C(obj, 1);
 }

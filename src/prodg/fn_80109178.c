@@ -61,7 +61,7 @@ void fn_80109178(void)
     fn_800AEEA8(w->unk278);
     fn_800AEEA8(w->unk27C);
     fn_8016FFF0(obj->unk2C, w->mtx);
-    w->unk600 = 1.0f;
+    w->unk600 = 0.0f;
     w->unk2DC = *fn_800AE1D0(w->unk278, lbl_801CF0BC, 0);
     w->unk2E0 = fn_800AE1D0(w->unk278, lbl_801CF0C8, 0);
     w->unk604 = obj->unk2C->unk2C->unk0;

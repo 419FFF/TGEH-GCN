@@ -21,7 +21,7 @@ void fn_80129D58(Obj_129D58 *obj)
     for (i = 0; i < 3; i++) {
         if (lbl_802263E0[i] == 0) {
             lbl_802263E0[i] = obj;
-            prop = fn_800AE1D0(obj, "AnimName", 0);
+            prop = fn_800AE1D0(obj, "meshname", 0);
             if (prop) {
                 name = *prop;
                 strcpy(buf, "models/");

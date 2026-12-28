@@ -63,9 +63,9 @@ void fn_800D6A34(s32 *mode)
     f32 m[16];
 
     if (*mode != 0xC) {
-        lbl_8026A920 = 0;
-        lbl_8026A928 = lbl_801C9FF8[0];
         lbl_8026A924 = 0;
+        lbl_8026A928 = lbl_801C9FF8[0];
+        lbl_8026A920 = 0;
     } else {
         lbl_8026A928 += lbl_8026A710;
         if (lbl_8026A920 == 0 && lbl_8026A928 > lbl_801C9FFC[0]) {
@@ -81,8 +81,8 @@ void fn_800D6A34(s32 *mode)
         }
         if (lbl_8026A928 > lbl_801CA008[0] && lbl_8026A924 == 0) {
             fn_80128CEC(fn_80129684(lbl_801C9FBC), 0);
-            lbl_8026A92C = 1;
             lbl_8026A924 = 1;
+            lbl_8026A92C = 1;
         }
         if (lbl_8026A928 > lbl_801CA00C[0]) {
             if (lbl_8026A924 != 0) {
@@ -101,9 +101,9 @@ void fn_800D6A34(s32 *mode)
                     }
                 }
             }
-            lbl_8026A924 = 0;
-            lbl_8026A928 = lbl_801C9FFC[0];
             lbl_8026A920 = 0;
+            lbl_8026A928 = lbl_801C9FFC[0];
+            lbl_8026A924 = 0;
         }
     }
     fn_800D4A10();

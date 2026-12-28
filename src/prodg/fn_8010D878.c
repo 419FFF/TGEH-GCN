@@ -42,7 +42,7 @@ void fn_8010D878(void) {
     if (type == 6) {
         fn_80186980(&base);
         fn_80185DC8(base.m[3], &pos);
-        angle = lbl_8026C4CC * 3.14159265f * 0.5f;
+        angle = lbl_8026C4CC * 3.14159f * 0.5f;
         fn_80186980(&rot);
         fn_801878C8(&rot, angle, 0.0f, 0.0f);
         fn_80186A68(&out, &base, &rot);
@@ -52,13 +52,13 @@ void fn_8010D878(void) {
     } else if (type == 7) {
         fn_80186980(&base);
         fn_80185DC8(base.m[3], &pos);
-        angle = -lbl_8026C4CC * 3.14159265f * 0.5f;
+        angle = -lbl_8026C4CC * 3.14159f * 0.5f;
         fn_80186980(&rot);
         fn_801878C8(&rot, angle, 0.0f, 0.0f);
         fn_80186A68(&out, &base, &rot);
         fn_80185D18(out.m[3], &pos);
         fn_8016FB30(lbl_80225EAC[lbl_8026C4BC]->model, &out, 0);
-        angle = -lbl_8026C4CC * 3.14159265f * 0.5f;
+        angle = -lbl_8026C4CC * 3.14159f * 0.5f;
         fn_80186980(&rot);
         fn_801878C8(&rot, angle, 0.0f, 0.0f);
         base.m[3][1] = -base.m[3][1];
@@ -68,7 +68,7 @@ void fn_8010D878(void) {
     } else if (lbl_8026C4BC == 6) {
         fn_80186980(&base);
         fn_80185DC8(base.m[3], &pos);
-        angle = lbl_8026C4CC * 3.14159265f * 0.5f;
+        angle = lbl_8026C4CC * 3.14159f * 0.5f;
         fn_80186980(&rot);
         fn_801878C8(&rot, angle, 0.0f, 0.0f);
         fn_80186A68(&out, &base, &rot);
@@ -78,13 +78,13 @@ void fn_8010D878(void) {
     } else {
         fn_80186980(&base);
         fn_80185DC8(base.m[3], &pos);
-        angle = -lbl_8026C4CC * 3.14159265f * 0.5f;
+        angle = -lbl_8026C4CC * 3.14159f * 0.5f;
         fn_80186980(&rot);
         fn_801878C8(&rot, angle, 0.0f, 0.0f);
         fn_80186A68(&out, &base, &rot);
         fn_80185D18(out.m[3], &pos);
         fn_8016FB30(lbl_80225EAC[type]->model, &out, 0);
-        angle = -lbl_8026C4CC * 3.14159265f * 0.5f;
+        angle = -lbl_8026C4CC * 3.14159f * 0.5f;
         fn_80186980(&rot);
         fn_801878C8(&rot, angle, 0.0f, 0.0f);
         base.m[3][1] = -base.m[3][1];

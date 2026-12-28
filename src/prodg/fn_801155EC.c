@@ -21,9 +21,9 @@ extern s32 lbl_8026C558[2];
 extern Actor_155EC *lbl_8026C53C;
 extern Actor_155EC *lbl_8026C540;
 extern Actor_155EC *lbl_8026C544;
+extern s32 lbl_8026C570;
 extern s32 lbl_8026C564;
 extern s32 lbl_8026C568;
-extern s32 lbl_8026C570;
 extern s32 fn_8015FE28(const char *);
 extern void fn_800628A4(s32, f32, f32);
 extern void *fn_80133F68(void *, int, u32);
@@ -58,7 +58,7 @@ void fn_801155EC(void)
     lbl_8026C558[0] = fn_80168264("light", &light);
 
     fn_80186980(mtx);
-    fn_801878C8(mtx, -2.7488936f, 2.3561945f, 0.0f);
+    fn_801878C8(mtx, -2.7488914f, 2.3561926f, 0.0f);
     fn_8016FB30(lbl_8026C558[0], mtx, 0);
 
     fn_80133F68(&light, 0, sizeof(light));
@@ -89,7 +89,7 @@ void fn_801155EC(void)
     if (lbl_8026C544 != 0 && lbl_8026C544->model->unk2C != 0) {
         fn_8016EFA4(*lbl_8026C544->model->unk2C, lbl_8026C544->model);
     }
-    lbl_8026C564 = 0;
     lbl_8026C570 = 0;
     lbl_8026C568 = 0;
+    lbl_8026C564 = 0;
 }

@@ -88,9 +88,9 @@ void fn_800F2684(void)
     if (fn_800B3A64(s->unk4 + 0x64) >= s->unk88->frames)
     {
       fn_800F06A4(s, "AnimationFramesPushPulley", 1, 0.1f, 6.0f, 0.0f);
-      fn_801878C8(anim, 0.0f, 1.5707963f, 0.0f);
+      fn_801878C8(anim, 0.0f, 1.5707964f, 0.0f);
       SetF2684(&dir, 0.0f, 0.0f, -170.0f);
-      fn_800F329C(&s->anim.pos, &dir, 1.5707963f);
+      fn_800F329C(&s->anim.pos, &dir, 1.5707964f);
       fn_800F0A98(anim, (s32)s->unk4);
       fn_8016FEC0(lbl_8021D5E8.unk0);
       s->state = 0x1F;
@@ -104,7 +104,7 @@ void fn_800F2684(void)
       s->unk134 = 0x17;
     }
     SetF2684(&dir, 0.0f, 0.0f, -170.0f);
-    fn_800F329C(&v, &dir, 1.5707963f);
+    fn_800F329C(&v, &dir, 1.5707964f);
     done = fn_800F06A4(s, "AnimationFramesPushPulley", 1, dist, 6.0f, 0.2f);
     break;
   case 0x20:

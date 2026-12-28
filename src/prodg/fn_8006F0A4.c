@@ -2,8 +2,8 @@
 
 void fn_8006F0A4(void) {
     M2C_UNK fn_80169C38(void *);
-    extern void *lbl_8026BAE8;
-    extern s32 lbl_8026BAEC;
+    extern void *lbl_8026BAEC;
+    extern s32 lbl_8026BAE8;
     void *temp_r30;
     void *var_r30;
 
@@ -15,6 +15,6 @@ void fn_8006F0A4(void) {
             var_r30 = temp_r30;
         } while (var_r30 != NULL);
     }
-    lbl_8026BAEC = 0;
-    lbl_8026BAE8 = NULL;
+    lbl_8026BAE8 = 0;
+    lbl_8026BAEC = NULL;
 }

@@ -71,7 +71,7 @@ Pack *fn_801B9C80(const char *name)
   pack->entries = fn_80169720(pack->header.count * sizeof(PackEntry), 1, 1);
   pack->dirNames = fn_80169720(pack->header.dirNameSize, 1, 1);
   pack->fileNames = fn_80169720(pack->header.fileNameSize, 1, 1);
-  if (fn_80134374(&pack->header, "HOG", 4) != 0)
+  if (fn_80134374(&pack->header, "WART", 4) != 0)
   {
     fn_80169C38(pack);
     return NULL;

@@ -25,7 +25,7 @@ void fn_801783F0(Voice_801783F0 *voice, Inst_801783F0 *inst) {
 
     switch (inst->wave) {
     case 0:
-        v = fn_80185710(voice->phase * 2.0f * 3.14159265f * 0.00390625f) * 64.0f;
+        v = fn_80185710(voice->phase * 2.0f * 3.141592f * 0.00390625f) * 64.0f;
         break;
     case 1:
         v = voice->phase <= 0x7F ? 0x40 : -0x40;

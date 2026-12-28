@@ -18,8 +18,8 @@ void fn_80072B10(void) {
     extern s32 lbl_8026BB60;
     extern f32 lbl_8026BB68;
     extern f32 lbl_8026BB6C;
-    extern f32 lbl_8026BB70;
     extern f32 lbl_8026BB74;
+    extern f32 lbl_8026BB70;
     extern s32 lbl_801FD1CC[3];
     extern char lbl_801C2C54[];
     extern char lbl_801C2C6C[];
@@ -37,7 +37,7 @@ void fn_80072B10(void) {
     lbl_8026BB60 = 1;
     fn_801777B0(lbl_8026A518);
     lbl_8026BB4C = 0;
-    lbl_8026BB70 = lbl_8026BB74 = 0.0f;
+    lbl_8026BB74 = lbl_8026BB70 = 0.0f;
     fn_8012C714();
     fn_80183ABC(lbl_801C2C54, lbl_801C2C6C);
     fn_80125F24();

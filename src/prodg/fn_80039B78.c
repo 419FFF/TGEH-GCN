@@ -207,24 +207,24 @@ void fn_80039B78(Actor_39B78 *actor, Player_39B78 *p)
                     turn *= fn_8018566C(turn) * lbl_8026A710;
                     tilt *= fn_8018566C(tilt) * lbl_8026A710;
                     p->yaw += turn;
-                    if (p->yaw > 0.610865f)
-                        p->yaw = 0.610865f;
-                    else if (p->yaw < -0.610865f)
-                        p->yaw = -0.610865f;
+                    if (p->yaw > 0.6108653f)
+                        p->yaw = 0.6108653f;
+                    else if (p->yaw < -0.6108653f)
+                        p->yaw = -0.6108653f;
                     p->pitch -= tilt;
-                    if (p->pitch > 0.610865f)
-                        p->pitch = 0.610865f;
-                    else if (p->pitch < -0.610865f)
-                        p->pitch = -0.610865f;
-                    if (p->pitch < -0.436332f)
-                        lbl_8026B9B0 = p->pitch + 0.436332f;
+                    if (p->pitch > 0.6108653f)
+                        p->pitch = 0.6108653f;
+                    else if (p->pitch < -0.6108653f)
+                        p->pitch = -0.6108653f;
+                    if (p->pitch < -0.43633235f)
+                        lbl_8026B9B0 = p->pitch + 0.43633235f;
                     else
                         lbl_8026B9B0 = 0.0f;
                     fn_80158B90(actor->skin->body->skeleton, p->bone, &u.v.m1);
                     SetVec4_39B78(&u.v.from, 90.0f, 32.0f, -22.0f, 1.0f);
                     fn_80187210(&u.v.from, &u.v.m1);
                     SetVec_39B78(&u.v.to, 0.0f, 0.0f, 5000.0f);
-                    fn_801878C8(&u.v.m2, p->pitch - 0.0872665f, p->yaw, 0.0f);
+                    fn_801878C8(&u.v.m2, p->pitch - 0.08726647f, p->yaw, 0.0f);
                     fn_8018702C(&u.v.to, &u.v.m2);
                     fn_80185D18(&u.v.to, &u.v.from);
                     u.v.to.w = 1.0f;
@@ -243,8 +243,8 @@ void fn_80039B78(Actor_39B78 *actor, Player_39B78 *p)
                     } else if (!fn_800B3568(p->anim2E0)) {
                         if (p->yaw < 0.0f) {
                             f32 frame = fn_800B348C(p->anim2E8);
-                            f32 side = -p->yaw / 0.610865f;
-                            f32 up = (1.0f - p->pitch / 0.610865f) * 0.5f;
+                            f32 side = -p->yaw / 0.6108653f;
+                            f32 up = (1.0f - p->pitch / 0.6108653f) * 0.5f;
                             f32 rest;
 
                             fn_800B31A8(p->anim2E8, 2, 0, 0xFFFF, 24.0f, MIN_39B78(-(up * side), -0.01f));
@@ -261,8 +261,8 @@ void fn_80039B78(Actor_39B78 *actor, Player_39B78 *p)
                             fn_800B33BC(p->anim2F4);
                         } else {
                             f32 frame = fn_800B348C(p->anim2EC);
-                            f32 side = p->yaw / 0.610865f;
-                            f32 up = (1.0f - p->pitch / 0.610865f) * 0.5f;
+                            f32 side = p->yaw / 0.6108653f;
+                            f32 up = (1.0f - p->pitch / 0.6108653f) * 0.5f;
                             f32 rest;
 
                             fn_800B31A8(p->anim2EC, 2, 0, 0xFFFF, 24.0f, MIN_39B78(-(up * side), -0.01f));

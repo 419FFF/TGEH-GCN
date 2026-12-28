@@ -141,8 +141,8 @@ void fn_800258B0(Obj800258B0 *obj)
         fn_800056D4(obj, 0x15);
         return;
     }
-    lbl_8026B8F0 = fn_80185758(0.767945f);
-    lbl_8026BAE4 = 0.767945f;
+    lbl_8026B8F0 = fn_80185758(0.76794493f);
+    lbl_8026BAE4 = 0.76794493f;
     fn_80133F68(lbl_801F1A04, 0, 10 * sizeof(float));
     lbl_8026A3B0 = 0;
     lbl_8026A3B4 = 0;

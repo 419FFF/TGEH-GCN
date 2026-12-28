@@ -61,7 +61,7 @@ void fn_80067890(void *arg0)
             }
             break;
         case 3:
-            obj->t += 0.032f;
+            obj->t += 0.031999998f;
             if (obj->t > 1.0f)
                 obj->t = 1.0f;
             fn_800674BC(obj, 0);
@@ -73,7 +73,7 @@ void fn_80067890(void *arg0)
                 fn_80191B6C(obj->handle1, lbl_8026A4BC);
             break;
         case 4:
-            obj->t -= 0.032f;
+            obj->t -= 0.031999998f;
             if (obj->t <= 0.0f)
                 obj->t = 0.0f;
             fn_800674BC(obj, 0);

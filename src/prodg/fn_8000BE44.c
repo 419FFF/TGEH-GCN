@@ -132,7 +132,7 @@ void fn_8000BE44(u8 *arg0)
                 d.x = v.x - s->x;
                 d.y = 0.0f;
                 d.z = v.z - s->z;
-                if (d.x * d.x + d.z * d.z < 1000000.0f) {
+                if (d.x * d.x + d.z * d.z < 250000.0f) {
                     fn_80186174(&d);
                     fn_801700B4(obj->model, &h2);
                     fn_8018710C(&d, h2);
@@ -181,7 +181,7 @@ void fn_8000BE44(u8 *arg0)
                 d.x = v.x - s->x;
                 d.y = 0.0f;
                 d.z = v.z - s->z;
-                if (d.x * d.x + d.z * d.z < 1000000.0f) {
+                if (d.x * d.x + d.z * d.z < 250000.0f) {
                     fn_80186174(&d);
                     fn_801700B4(obj->model, &h2);
                     fn_8018710C(&d, h2);

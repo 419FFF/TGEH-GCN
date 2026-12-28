@@ -35,7 +35,7 @@ void fn_80085964(Obj_80085964* obj) {
         size.x = size.y = obj->unk_38;
         Vec2Set_80085964(&pos, obj->unk_40, obj->unk_48);
         obj->unk_60 = effect;
-        fn_800858E0(effect, &pos, &size, 1000000.0f);
+        fn_800858E0(effect, &pos, &size, 50.0f);
         obj->unk_10 |= 0x2000;
     }
 }

@@ -30,8 +30,8 @@ int fn_800C1210(void)
     }
     switch (lbl_8026C104) {
     case 0:
-        lbl_8026C108 = 1;
         lbl_8026C104 = 1;
+        lbl_8026C108 = 1;
         break;
     case 1:
         if (up && lbl_8026C108 > 0) {

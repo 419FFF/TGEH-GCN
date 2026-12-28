@@ -82,7 +82,7 @@ void fn_800FC0CC(void) {
     mtx[12] = pos.x;
     mtx[13] = pos.y;
     mtx[14] = pos.z;
-    vecSet_800FC0CC(&angles, *(float *)(lbl_80220184.unk14 + 0x18) + 2000.0f, 1.2217305f, 1.5707964f);
+    vecSet_800FC0CC(&angles, *(float *)(lbl_80220184.unk14 + 0x18) + 2000.0f, 1.2217306f, 1.5707964f);
     fn_800041A4(mtx, view, &angles);
     fn_8016FB30(lbl_8026C218, view, 1);
     if (lbl_80220184.flag != 0) {

@@ -32,9 +32,9 @@ typedef struct {
 
 extern State_800E61B8 lbl_80218E2C;
 extern float lbl_8026C3AC;
-extern int lbl_8026A998;
 extern int lbl_8026C3B0;
 extern int lbl_8026A994;
+extern int lbl_8026A998;
 extern void fn_80133F68(void *, int, int);
 extern int fn_80132F1C(char *, const char *, ...);
 extern char *fn_80134090(char *, const char *);
@@ -80,9 +80,9 @@ void fn_800E61B8(void) {
     lbl_80218E2C.work.unk18CC = -1;
     lbl_80218E2C.work.unk18D0 = -1;
     lbl_8026C3AC = 0.0f;
-    lbl_8026A998 = 0;
     lbl_8026C3B0 = 0;
     lbl_8026A994 = 0;
+    lbl_8026A998 = 0;
     lbl_80218E2C.unk19F4 = 1;
     fn_800E5E84();
 }

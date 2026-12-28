@@ -39,9 +39,9 @@ void fn_800ADD84(int a) {
     unsigned int i;
     int n;
 
-    lbl_8026BF38 = 0;
     lbl_8026A738 = 0;
     lbl_8026BF2C = 0;
+    lbl_8026BF38 = 0;
     i = 0;
     fn_80169E14();
     lbl_8026BF34 = fn_8012AF88(0x800);

@@ -45,7 +45,7 @@ void fn_800D2E24(void) {
     desc.z = 1.0f;
     lbl_8021651C.unk7E4 = fn_80168264("light", &desc);
     fn_80186980(m);
-    fn_801878C8(m, 1.5708f, 0.0f, 0.0f);
+    fn_801878C8(m, 1.570795f, 0.0f, 0.0f);
     fn_8016FB30(lbl_8021651C.unk7E4, m, 0);
     fn_8017490C();
     lbl_8026C310 = lbl_8026CBA4;
