@@ -11,9 +11,9 @@
 <rect x="20" y="108" width="10" height="10" fill="#238636"/>
 <text x="36" y="118" font-size="13">Matched: 4,190</text>
 <rect x="220" y="108" width="10" height="10" fill="#bf8700"/>
-<text x="236" y="118" font-size="13">Attempt: 1,158</text>
+<text x="236" y="118" font-size="13">Attempt: 1,159</text>
 <rect x="420" y="108" width="10" height="10" fill="#64748b"/>
-<text x="436" y="118" font-size="13">Open: 117</text>
+<text x="436" y="118" font-size="13">Open: 116</text>
 <rect x="620" y="108" width="10" height="10" fill="#b54747"/>
 <text x="636" y="118" font-size="13">Aside: 157</text>
 <text x="20" y="144" font-size="12">Function map: up to 2 function(s) per tile</text>
@@ -8023,9 +8023,9 @@
 <g><title>Functions 4,923–4,924: {&#x27;matched&#x27;: 2}</title>
 <rect x="630.000" y="460" width="8.000" height="8" fill="#238636"/>
 </g>
-<g><title>Functions 4,925–4,926: {&#x27;matched&#x27;: 1, &#x27;open&#x27;: 1}</title>
+<g><title>Functions 4,925–4,926: {&#x27;matched&#x27;: 1, &#x27;attempt&#x27;: 1}</title>
 <rect x="640.000" y="460" width="4.000" height="8" fill="#238636"/>
-<rect x="644.000" y="460" width="4.000" height="8" fill="#64748b"/>
+<rect x="644.000" y="460" width="4.000" height="8" fill="#bf8700"/>
 </g>
 <g><title>Functions 4,927–4,928: {&#x27;matched&#x27;: 2}</title>
 <rect x="650.000" y="460" width="8.000" height="8" fill="#238636"/>
